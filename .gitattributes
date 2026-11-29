@@ -1,0 +1,6 @@
+# Ensure shell scripts and container configs always use Linux LF line endings
+*.sh text eol=lf
+Dockerfile text eol=lf
+Caddyfile text eol=lf
+docker-compose.yml text eol=lf
+drizzle/*.sql text eol=lf

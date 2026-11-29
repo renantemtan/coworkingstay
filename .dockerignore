@@ -8,9 +8,10 @@ node_modules
 *.tsbuildinfo
 npm-debug.log*
 
-# Local-only planning docs, tests & one-off scripts
+# Local-only planning docs, tests, migrations & host scripts
 CONCIERGE_AI_SOLUTION_PLAN.md
 concierge-ai-*.md
 docs/
 tests/
 scripts/
+drizzle/

@@ -2,6 +2,7 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { POST as contactPost } from '@/app/api/contact/route';
 import { POST as waitlistPost } from '@/app/api/waitlist/route';
 import { POST as bookingsPost } from '@/app/api/bookings/route';
+import { GET as healthGet } from '@/app/api/health/route';
 
 function jsonRequest(url: string, body: Record<string, unknown>, ip: string): Request {
   return new Request(url, {
@@ -153,5 +154,14 @@ describe('Lead & Booking API Route Handlers', () => {
     expect(json.estimate.totalPhp).toBe(15560);
     expect(json.estimate.totalUsd).toBe(300);
     expect(json.estimate.depositUsd).toBe(150);
+  });
+
+  it('returns healthy status from /api/health when DATABASE_URL is not configured', async () => {
+    const res = await healthGet();
+    expect(res.status).toBe(200);
+    const json = (await res.json()) as { ok: boolean; status: string; db: string };
+    expect(json.ok).toBe(true);
+    expect(json.status).toBe('healthy');
+    expect(json.db).toBe('not_configured');
   });
 });
