@@ -6,7 +6,6 @@ import {
   Zap, Wind, Network, Users, Lightbulb, Globe, TrendingUp, Heart,
   Target, Eye, Shield, Leaf
 } from 'lucide-react';
-import { cn } from "@/lib/utils";
 
 const pillarIconMap: Record<string, React.ReactNode> = {
   Zap: <Zap className="h-8 w-8" />,

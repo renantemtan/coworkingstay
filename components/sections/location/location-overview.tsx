@@ -3,6 +3,7 @@
 import { Zap, Wind, Network, Monitor, BedDouble, MapPin, Palmtree, Wifi, Dumbbell, ShieldCheck, Projector, Armchair, Coffee } from "lucide-react";
 import { motion } from "framer-motion";
 import Image from "next/image";
+import type { LocationPhoto } from "@/types/content";
 
 interface Pillar {
     id: string;
@@ -25,6 +26,7 @@ interface LocationOverviewProps {
     accommodationBeds?: string;
     activitiesDescription?: string;
     pillars?: Pillar[];
+    photo?: LocationPhoto;
 }
 
 const PILLAR_ICON_MAP: Record<string, React.ReactNode> = {
@@ -76,6 +78,7 @@ export function LocationOverview({
     accommodationBeds,
     activitiesDescription,
     pillars,
+    photo,
 }: LocationOverviewProps) {
     const topAmenities = (amenities || []).slice(0, 8);
 
@@ -176,23 +179,29 @@ export function LocationOverview({
 
                     {/* RIGHT: Photo on top + Amenity pills below */}
                     <div className="flex flex-col gap-5">
-                        {/* Exterior photo */}
-                        <motion.div
-                            initial={{ opacity: 0, x: 16 }}
-                            whileInView={{ opacity: 1, x: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 0.5 }}
-                            className="relative w-full rounded-2xl overflow-hidden shadow-md"
-                            style={{ aspectRatio: "4/3" }}
-                        >
-                            <Image
-                                src="/images/overview-exterior-placeholder.png"
-                                alt="Hotel exterior"
-                                fill
-                                className="object-cover"
-                                sizes="(max-width: 1024px) 100vw, 50vw"
-                            />
-                        </motion.div>
+                        {photo && (
+                            <motion.figure
+                                initial={{ opacity: 0, x: 16 }}
+                                whileInView={{ opacity: 1, x: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ duration: 0.5 }}
+                            >
+                                <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-md">
+                                    <Image
+                                        src={photo.src}
+                                        alt={photo.alt}
+                                        fill
+                                        className="object-cover"
+                                        sizes="(max-width: 1023px) 100vw, 50vw"
+                                    />
+                                </div>
+                                {photo.caption && (
+                                    <figcaption className="mt-2 text-sm italic text-gray-500">
+                                        {photo.caption}
+                                    </figcaption>
+                                )}
+                            </motion.figure>
+                        )}
 
                         {/* Amenity pills */}
                         {topAmenities.length > 0 && (

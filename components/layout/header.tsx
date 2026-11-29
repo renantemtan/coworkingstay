@@ -10,7 +10,6 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
@@ -106,22 +105,25 @@ export function Header({ locations, activeLocation }: HeaderProps) {
         }}
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex h-14 items-center justify-between md:h-16">
+          <div className="flex h-14 items-center justify-between gap-4 md:h-16">
             {/* Logo */}
-            <Link href={logoLink} className="flex items-center gap-2">
+            <Link href={logoLink} className="flex shrink-0 items-center gap-2">
               <img
                 src={logoSrc}
                 alt={brandName}
+                width={273}
+                height={191}
+                decoding="async"
                 className="h-10 w-auto"
               />
               <div className="hidden flex-col sm:flex">
                 <span className="font-sora text-sm font-bold text-foreground">{brandName}</span>
-                <span className="text-xs text-muted-foreground">{brandTagline}</span>
+                <span className="text-xs text-muted-foreground md:hidden lg:block">{brandTagline}</span>
               </div>
             </Link>
 
             {/* Desktop Navigation */}
-            <nav className="hidden items-center gap-8 md:flex">
+            <nav className="hidden items-center gap-5 md:flex lg:gap-8">
               <Link href="/" className="text-sm font-medium transition-colors hover:text-primary">
                 Home
               </Link>

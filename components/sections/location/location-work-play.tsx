@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { Compass, Palmtree, Waves, Ticket } from "lucide-react";
+import type { LocationPhoto } from "@/types/content";
 
 interface ActivityCategory {
     category: string;
@@ -13,6 +14,7 @@ interface LocationWorkPlayProps {
     activitiesDescription?: string;
     activitiesDisclaimer?: string;
     activities?: ActivityCategory[];
+    photos?: LocationPhoto[];
     locationName?: string;
 }
 
@@ -33,7 +35,7 @@ const CATEGORY_COLORS: Record<string, { bg: string; icon: React.ReactNode }> = {
     "Local Culture": { bg: "#EAA785", icon: <Ticket className="h-5 w-5 text-white" /> },
 };
 
-export function LocationWorkPlay({ activitiesDescription, activitiesDisclaimer, activities, locationName }: LocationWorkPlayProps) {
+export function LocationWorkPlay({ activitiesDescription, activitiesDisclaimer, activities, photos = [], locationName }: LocationWorkPlayProps) {
     if (!activities || activities.length === 0) return null;
 
     const modifiedDisclaimer = activitiesDisclaimer
@@ -69,7 +71,7 @@ export function LocationWorkPlay({ activitiesDescription, activitiesDisclaimer, 
                 </motion.div>
 
                 {/* Activity cards grid */}
-                <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <div className={`grid sm:grid-cols-2 lg:grid-cols-4 gap-6 ${modifiedDisclaimer || photos.length > 0 ? "mb-16" : ""}`}>
                     {activities.map((block, i) => {
                         const colors = CATEGORY_COLORS[block.category] || { bg: "#0158F5", icon: <Compass className="h-5 w-5 text-white" /> };
 
@@ -108,25 +110,42 @@ export function LocationWorkPlay({ activitiesDescription, activitiesDisclaimer, 
                     </p>
                 )}
 
-                {/* Picture Grid showing lifestyle */}
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-5xl mx-auto">
-                    {[
-                        "/images/lifestyles/water.png",
-                        "/images/lifestyles/culture.png",
-                        "/images/lifestyles/leisure.png"
-                    ].map((src, i) => (
-                        <motion.div
-                            key={i}
-                            initial={{ opacity: 0, scale: 0.95 }}
-                            whileInView={{ opacity: 1, scale: 1 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: i * 0.15, duration: 0.5 }}
-                            className="relative aspect-square rounded-2xl overflow-hidden shadow-lg border-2 border-white/50"
-                        >
-                            <Image src={src} alt="Lifestyle activity" fill className="object-cover hover:scale-105 transition-transform duration-700" />
-                        </motion.div>
-                    ))}
-                </div>
+                {photos.length > 0 && (
+                    <div
+                        className={`mx-auto grid gap-4 ${
+                            photos.length === 1
+                                ? "max-w-[21rem] grid-cols-1"
+                                : photos.length === 2
+                                  ? "max-w-md grid-cols-1 sm:max-w-[43rem] sm:grid-cols-2"
+                                  : "max-w-md grid-cols-1 sm:max-w-5xl sm:grid-cols-3"
+                        }`}
+                    >
+                        {photos.map((photo, i) => (
+                            <motion.div
+                                key={photo.src}
+                                initial={{ opacity: 0, scale: 0.95 }}
+                                whileInView={{ opacity: 1, scale: 1 }}
+                                viewport={{ once: true }}
+                                transition={{ delay: i * 0.15, duration: 0.5 }}
+                                className="relative aspect-square w-full overflow-hidden rounded-2xl border-2 border-white/50 shadow-lg"
+                            >
+                                <Image
+                                    src={photo.src}
+                                    alt={photo.alt}
+                                    fill
+                                    sizes={
+                                        photos.length === 1
+                                            ? "(max-width: 639px) 100vw, 336px"
+                                            : photos.length === 2
+                                              ? "(max-width: 639px) 100vw, (max-width: 767px) 50vw, 336px"
+                                              : "(max-width: 639px) 100vw, (max-width: 1023px) 33vw, 336px"
+                                    }
+                                    className="object-cover transition-transform duration-700 hover:scale-105"
+                                />
+                            </motion.div>
+                        ))}
+                    </div>
+                )}
 
             </div>
         </section>

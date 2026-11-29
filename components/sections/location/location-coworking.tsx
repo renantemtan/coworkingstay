@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { Monitor, Wifi, Zap, Presentation, Users, Briefcase, CheckCircle2, Info } from "lucide-react";
+import { Monitor, Presentation, Briefcase, CheckCircle2, Info } from "lucide-react";
 import { CoworkingDetails } from "@/types/content";
 import { motion } from "framer-motion";
 
@@ -12,6 +12,8 @@ interface LocationCoworkingProps {
 
 export function LocationCoworking({ coworking, targetActivities }: LocationCoworkingProps) {
     if (!coworking) return null;
+
+    const photos = coworking.photos ?? [];
 
     return (
         <section className="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-[#0C4A96]" id="coworking">
@@ -44,7 +46,7 @@ export function LocationCoworking({ coworking, targetActivities }: LocationCowor
                 </motion.div>
 
                 {/* Two-column layout */}
-                <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+                <div className={`grid items-start gap-12 lg:gap-16 ${photos.length > 0 ? "lg:grid-cols-2" : "mx-auto max-w-3xl"}`}>
 
                     {/* LEFT: Content */}
                     <div className="space-y-8">
@@ -108,27 +110,56 @@ export function LocationCoworking({ coworking, targetActivities }: LocationCowor
 
                     </div>
 
-                    {/* RIGHT: Photos */}
-                    <div className="space-y-6">
-                        {coworking.photos?.map((photo, i) => (
+                    {photos.length > 0 && (
+                        <div className="space-y-4 lg:sticky lg:top-24">
+                            {/* Main photo */}
                             <motion.div
-                                key={i}
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ delay: i * 0.15, duration: 0.5 }}
-                                className="relative rounded-2xl overflow-hidden shadow-2xl"
-                                style={{ aspectRatio: i === 0 ? "16/10" : "16/9" }}
+                                transition={{ duration: 0.5 }}
+                                className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-2xl"
                             >
                                 <Image
-                                    src={photo}
-                                    alt={`Coworking space ${i + 1}`}
+                                    src={photos[0].src}
+                                    alt={photos[0].alt}
                                     fill
+                                    sizes="(max-width: 1023px) 100vw, 50vw"
                                     className="object-cover"
                                 />
                             </motion.div>
-                        ))}
-                    </div>
+
+                            {/* Smaller supporting photos */}
+                            {photos.length > 1 && (
+                                <div className="grid grid-cols-3 gap-3 sm:gap-4">
+                                    {photos.slice(1).map((photo, i) => (
+                                        <motion.div
+                                            key={photo.src}
+                                            initial={{ opacity: 0, y: 20 }}
+                                            whileInView={{ opacity: 1, y: 0 }}
+                                            viewport={{ once: true }}
+                                            transition={{ delay: (i + 1) * 0.12, duration: 0.5 }}
+                                            className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-lg"
+                                        >
+                                            <Image
+                                                src={photo.src}
+                                                alt={photo.alt}
+                                                fill
+                                                sizes="(max-width: 1023px) 33vw, 17vw"
+                                                className="object-cover"
+                                            />
+                                        </motion.div>
+                                    ))}
+                                </div>
+                            )}
+
+                            {coworking.photoNote && (
+                                <p className="text-xs italic text-white/70">
+                                    {coworking.photoNote}
+                                </p>
+                            )}
+                        </div>
+                    )}
                 </div>
 
                 {/* Centered "What to Bring" (i) box after Standard Tech Setup & Note */}
@@ -137,14 +168,14 @@ export function LocationCoworking({ coworking, targetActivities }: LocationCowor
                         <div
                             className="rounded-xl p-5 flex items-start gap-3 text-sm leading-relaxed shadow-sm"
                             style={{
-                                backgroundColor: "#FDF4F1",
-                                border: "1px solid rgba(232, 112, 79, 0.25)",
+                                backgroundColor: "rgba(255, 255, 255, 0.05)",
+                                border: "1px solid rgba(255, 255, 255, 0.12)",
                                 color: "#E8704F",
                             }}
                         >
                             <Info className="h-5 w-5 flex-shrink-0 mt-0.5" />
-                            <p style={{ color: "#333F50", opacity: 0.9 }}>
-                                <strong style={{ color: "#333F50" }}>What to Bring:</strong>{" "}
+                            <p style={{ color: "rgba(255,255,255,0.85)" }}>
+                                <strong style={{ color: "#FFFFFF" }}>What to Bring:</strong>{" "}
                                 {coworking.whatToBring.split(/(\*\*.*?\*\*)/g).map((part, idx) =>
                                     part.startsWith("**") && part.endsWith("**") ? (
                                         <strong key={idx}>{part.slice(2, -2)}</strong>

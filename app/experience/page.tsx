@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
@@ -9,9 +10,24 @@ import { TargetAudience } from '@/components/sections/target-audience';
 
 export async function generateMetadata(): Promise<Metadata> {
   const brand = await getBrandConfig();
+  const title = `The ${brand.identity.name} Experience — ${brand.pillars.map(p => p.title).join(', ')}`;
+  const description = brand.identity.mission;
   return {
-    title: `The ${brand.identity.name} Experience — ${brand.pillars.map(p => p.title).join(', ')}`,
-    description: brand.identity.mission,
+    title,
+    description,
+    openGraph: {
+      title: `${title} | ${brand.identity.name}`,
+      description,
+      url: '/experience',
+      type: 'website',
+      images: ['/opengraph-image'],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${title} | ${brand.identity.name}`,
+      description,
+      images: ['/opengraph-image'],
+    },
     alternates: {
       canonical: '/experience',
     },
@@ -23,6 +39,14 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function ExperiencePage() {
   const brand = await getBrandConfig();
   const locations = await getAllLocations();
+
+  const orderedIds = ['work-n-wave', 'work-n-lake', 'work-n-surf'];
+  const showcaseLocations = orderedIds
+    .map((id) => locations.find((loc) => loc.id === id))
+    .filter(
+      (loc): loc is NonNullable<typeof loc> =>
+        Boolean(loc && loc.image && loc.overviewPhoto?.src)
+    );
 
   return (
     <div className="min-h-screen bg-white">
@@ -46,6 +70,52 @@ export default async function ExperiencePage() {
           uvp={brand.identity.uniqueValueProposition}
           mission=""
         />
+
+        {/* Destination Photo Sections (Work 'n Wave, Work 'n Lake, Work 'n Surf) */}
+        <section
+          aria-label="Destination Showcase"
+          className="bg-white px-6 py-16 sm:py-20 lg:px-8 lg:py-24"
+        >
+          <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 sm:gap-14 lg:grid-cols-3 lg:gap-10 xl:gap-12">
+            {showcaseLocations.map((loc) => {
+              const heroAlt =
+                loc.gallery?.find((photo) => photo.src === loc.image)?.alt ||
+                `${loc.name} destination view`;
+              const overviewPhoto = loc.overviewPhoto!;
+
+              return (
+                <div
+                  key={loc.id}
+                  className="mx-auto w-full max-w-md sm:max-w-lg lg:max-w-none"
+                >
+                  <div className="relative pr-[12%] pb-[14%]">
+                    {/* Bigger Picture: Location Hero Image */}
+                    <div className="relative aspect-[16/11] w-full overflow-hidden rounded-2xl shadow-lg ring-1 ring-black/5">
+                      <Image
+                        src={loc.image}
+                        alt={heroAlt}
+                        fill
+                        sizes="(max-width: 1023px) 88vw, 28vw"
+                        className="object-cover"
+                      />
+                    </div>
+
+                    {/* Smaller Overlapping Picture: Location "At a Glance" Image */}
+                    <div className="absolute right-0 bottom-0 z-10 aspect-[4/3] w-[54%] overflow-hidden rounded-xl shadow-2xl ring-4 ring-white sm:rounded-2xl sm:ring-[6px]">
+                      <Image
+                        src={overviewPhoto.src}
+                        alt={overviewPhoto.alt}
+                        fill
+                        sizes="(max-width: 1023px) 52vw, 18vw"
+                        className="object-cover"
+                      />
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
 
         {/* Built For People Like You Section */}
         <TargetAudience personas={brand.personas} />

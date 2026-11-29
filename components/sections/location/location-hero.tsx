@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
@@ -20,13 +20,8 @@ interface LocationHeroProps {
     cta: string;
 }
 
-export function LocationHero({ name, tagline, image, logoUrl, status, hideStatus, statusColor, cta }: LocationHeroProps) {
+export function LocationHero({ name, tagline, image, logoUrl, status, hideStatus, cta }: LocationHeroProps) {
     const [isWaitlistOpen, setIsWaitlistOpen] = useState(false);
-
-    const scrollToOverview = () => {
-        const el = document.getElementById("overview");
-        if (el) el.scrollIntoView({ behavior: "smooth" });
-    };
 
     const handleCTAClick = (e: React.MouseEvent) => {
         if (cta.toLowerCase().includes('waitlist')) {
@@ -47,6 +42,7 @@ export function LocationHero({ name, tagline, image, logoUrl, status, hideStatus
                     alt={`${name} — CoWorkingStay`}
                     fill
                     priority
+                    sizes="100vw"
                     className="object-cover"
                 />
             </div>
@@ -82,6 +78,9 @@ export function LocationHero({ name, tagline, image, logoUrl, status, hideStatus
                             <img
                                 src={logoUrl}
                                 alt={`${name} Logo`}
+                                width={275}
+                                height={193}
+                                decoding="async"
                                 className="h-20 w-auto sm:h-28 lg:h-32"
                             />
                         )}

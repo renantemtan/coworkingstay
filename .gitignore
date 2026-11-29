@@ -13,3 +13,8 @@ node_modules/
 !.env.example
 .DS_Store
 tsconfig.tsbuildinfo
+
+# Local-only planning & architecture notes (exclude from repo/production)
+CONCIERGE_AI_SOLUTION_PLAN.md
+concierge-ai-*.md
+docs/

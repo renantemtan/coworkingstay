@@ -22,6 +22,9 @@ export function Footer({ locations }: FooterProps) {
               <img
                 src="/logos/coworkingstay_logo.svg"
                 alt="CoWorkingStay"
+                width={273}
+                height={191}
+                decoding="async"
                 className="h-10 w-auto"
               />
               <span className="font-sora font-bold text-foreground">CoWorkingStay</span>
@@ -106,14 +109,19 @@ export function Footer({ locations }: FooterProps) {
                   </a>
                 </li>
               )}
-              {primaryContact?.number && primaryContact.number !== 'TBD' && (
-                <li className="flex items-start gap-2">
+              {(primaryContact?.phones && primaryContact.phones.length > 0
+                ? primaryContact.phones.map((p) => p.number)
+                : primaryContact?.number && primaryContact.number !== 'TBD'
+                ? [primaryContact.number]
+                : []
+              ).map((phoneNumber) => (
+                <li key={phoneNumber} className="flex items-start gap-2">
                   <Phone className="h-5 w-5 flex-shrink-0 text-primary" />
-                  <a href={`tel:${primaryContact.number.replace(/\s/g, '')}`} className="text-sm text-muted-foreground transition-colors hover:text-primary">
-                    {primaryContact.number}
+                  <a href={`tel:${phoneNumber.replace(/\s/g, '')}`} className="text-sm text-muted-foreground transition-colors hover:text-primary">
+                    {phoneNumber}
                   </a>
                 </li>
-              )}
+              ))}
               <li className="flex items-start gap-2">
                 <MapPin className="h-5 w-5 flex-shrink-0 text-primary" />
                 <span className="text-sm text-muted-foreground">Philippines</span>

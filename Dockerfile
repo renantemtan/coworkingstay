@@ -26,7 +26,7 @@ COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./next/static
 COPY --from=builder --chown=nextjs:nodejs /app/content ./content
 
-RUN mv ./next/static ./.next/static && rmdir ./next
+RUN mv ./next/static ./.next/static && rmdir ./next && mkdir -p ./.next/cache && chown -R nextjs:nodejs ./.next/cache
 
 USER nextjs
 EXPOSE 3000

@@ -14,6 +14,21 @@ export const metadata: Metadata = {
   title: 'Frequently Asked Questions — Coworking Hotel FAQ',
   description:
     'Find answers about CoWorkingStay — booking, internet speed, amenities, workspaces, nightshift support, team retreats, and coworking hotel stays in the Philippines.',
+  openGraph: {
+    title: 'Frequently Asked Questions — Coworking Hotel FAQ | CoWorkingStay',
+    description:
+      'Find answers about CoWorkingStay — booking, internet speed, amenities, workspaces, nightshift support, team retreats, and coworking hotel stays in the Philippines.',
+    url: '/faq',
+    type: 'website',
+    images: ['/opengraph-image'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Frequently Asked Questions — Coworking Hotel FAQ | CoWorkingStay',
+    description:
+      'Find answers about CoWorkingStay — booking, internet speed, amenities, workspaces, nightshift support, team retreats, and coworking hotel stays in the Philippines.',
+    images: ['/opengraph-image'],
+  },
   alternates: {
     canonical: '/faq',
   },

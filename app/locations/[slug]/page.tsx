@@ -3,10 +3,6 @@ import { notFound } from 'next/navigation';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { getLocation, getAllLocations } from '@/lib/content-loader';
-import { Badge } from '@/components/ui/badge';
-import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
-import { CheckCircle2, MapPin, Wifi, Lock } from 'lucide-react';
 import { LocalBusinessSchema } from '@/components/seo/structured-data';
 
 // Modular Location Components
@@ -30,6 +26,24 @@ interface LocationPageProps {
   }>;
 }
 
+function getDestinationLabel(address?: string, fallbackName?: string): string {
+  if (!address) return (fallbackName || '').replace(/^Work 'n\s+/i, '');
+  const parts = address
+    .split(',')
+    .map((part) => part.trim())
+    .filter((part) => part.toLowerCase() !== 'philippines');
+  if (parts.length >= 2 && parts[0].toLowerCase().includes('white beach')) {
+    return parts.slice(1).join(', ');
+  }
+  return parts.join(', ');
+}
+
+function buildLocationMetaDescription(tagline: string, description?: string): string {
+  const firstSentence = (description || '').split(/(?<=[.!?])\s+/)[0]?.trim() || '';
+  const combined = [tagline.trim(), firstSentence].filter(Boolean).join(' ');
+  return `${combined} Coworking hotel with focus zones, high-speed Wi-Fi, and power backup.`.slice(0, 160).trim();
+}
+
 export async function generateMetadata(props: LocationPageProps): Promise<Metadata> {
   const params = await props.params;
   const location = await getLocation(params.slug);
@@ -40,14 +54,26 @@ export async function generateMetadata(props: LocationPageProps): Promise<Metada
     };
   }
 
+  const destination = getDestinationLabel(location.address, location.name);
+  const metaDescription = buildLocationMetaDescription(location.tagline, location.description);
+
+  const ogImageUrl = `/locations/${location.slug}/opengraph-image`;
+
   return {
-    title: `${location.name} — Coworking Space Hotel in ${location.name.replace("Work 'n ", "")}`,
-    description: `${location.tagline} ${(location.description || '').substring(0, 120)}. Coworking hotel with focus zones, high-speed Wi-Fi, and power backup.`,
+    title: `${location.name} — Coworking Hotel in ${destination}`,
+    description: metaDescription,
     openGraph: {
-      title: `${location.name} | CoWorkingStay`,
-      description: location.tagline,
+      title: `${location.name} (${destination}) | CoWorkingStay`,
+      description: metaDescription,
       url: `/locations/${location.slug}`,
       type: 'website',
+      images: [ogImageUrl],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${location.name} (${destination}) | CoWorkingStay`,
+      description: metaDescription,
+      images: [ogImageUrl],
     },
     alternates: {
       canonical: `/locations/${location.slug}`,
@@ -114,6 +140,7 @@ export default async function LocationPage(props: LocationPageProps) {
             accommodationBeds={location.accommodation?.beds}
             activitiesDescription={location.activitiesDescription}
             pillars={brand.pillars}
+            photo={location.overviewPhoto}
           />
         )}
 
@@ -129,6 +156,7 @@ export default async function LocationPage(props: LocationPageProps) {
           activitiesDescription={location.activitiesDescription}
           activitiesDisclaimer={location.activitiesDisclaimer}
           activities={location.activities}
+          photos={location.activityPhotos}
           locationName={location.name}
         />
         {!isComingSoon && (
@@ -137,7 +165,7 @@ export default async function LocationPage(props: LocationPageProps) {
           />
         )}
         {!isComingSoon && <LocationLoyalty />}
-        <LocationGallery gallery={location.gallery} />
+        <LocationGallery gallery={location.gallery} note={location.galleryNote} />
         {!isComingSoon && <LocationGettingHere gettingHere={location.gettingHere} />}
         {!isComingSoon && <LocationPoliciesSection locationPolicies={location.locationPolicies} />}
         <LocationContactSection contact={location.contact} locationName={location.name} isComingSoon={isComingSoon} />

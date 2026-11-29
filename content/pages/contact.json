@@ -2,8 +2,19 @@
     "title": "Contact Us",
     "description": "We'd love to hear from you. Reach out with any questions.",
     "contactInfo": {
-        "mobile": "+63 917 837 5643",
+        "mobile": "+63 915 333 6948",
+        "phones": [
+            {
+                "number": "+63 915 333 6948",
+                "channels": "Mobile Call • SMS • WhatsApp • Viber • Telegram"
+            },
+            {
+                "number": "+63 917 837 5643",
+                "channels": "Mobile Call Only • WhatsApp • Telegram"
+            }
+        ],
         "landline": "+63 43 748 9110",
+        "hideLandline": true,
         "email": "worknwave@coworkingstay.com",
         "address": "White Beach San Isidro, Puerto Galera, Philippines",
         "socials": {

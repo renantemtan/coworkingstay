@@ -16,6 +16,7 @@ export interface RoomPricingConfig {
   minRooms: number;
   maxRooms: number;
   depositRatio: number;
+  indicativeNote: string;
   inclusions: string;
   exclusions: string;
   availabilityNote: string;
@@ -30,6 +31,8 @@ export const WORK_N_WAVE_PRICING: RoomPricingConfig = {
   minRooms: 1,
   maxRooms: 8,
   depositRatio: 0.5,
+  indicativeNote:
+    'Rates are indicative only and are subject to change. Contact us for current rates and promo.',
   inclusions: 'Includes coworking space access',
   exclusions: 'No breakfast included',
   availabilityNote: '1 to 8 rooms per request, subject to availability',

@@ -16,6 +16,7 @@ import {
     CheckCircle2,
     Info,
     ArrowRight,
+    CircleDollarSign,
 } from "lucide-react";
 import { motion } from "framer-motion";
 import { formatCurrency, type CurrencyCode } from "@/lib/pricing";
@@ -45,6 +46,8 @@ export function LocationAccommodation({
 
     if (!accommodation) return null;
 
+    const photos = accommodation.photos ?? [];
+    const rates = accommodation.rates;
     const bookingHref = locationName
         ? `/contact?mode=booking&location=${encodeURIComponent(locationSlug || "")}&subject=${encodeURIComponent(`Booking Inquiry for ${locationName}`)}`
         : "/contact?mode=booking";
@@ -75,28 +78,30 @@ export function LocationAccommodation({
                     </p>
                 </motion.div>
 
-                <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div className={`grid items-start gap-12 lg:gap-16 ${photos.length > 0 ? "lg:grid-cols-2" : "mx-auto max-w-3xl"}`}>
 
-                    {/* LEFT: Photos */}
-                    <div className="grid grid-cols-2 gap-4">
-                        {accommodation.photos?.map((photo, i) => (
-                            <motion.div
-                                key={i}
-                                initial={{ opacity: 0, scale: 0.95 }}
-                                whileInView={{ opacity: 1, scale: 1 }}
-                                viewport={{ once: true }}
-                                transition={{ delay: i * 0.15, duration: 0.5 }}
-                                className={`relative rounded-2xl overflow-hidden shadow-md ${i === 0 ? "col-span-2 aspect-[16/9]" : "aspect-square"}`}
-                            >
-                                <Image
-                                    src={photo}
-                                    alt={`Room view ${i + 1}`}
-                                    fill
-                                    className="object-cover hover:scale-105 transition-transform duration-700"
-                                />
-                            </motion.div>
-                        ))}
-                    </div>
+                    {photos.length > 0 && (
+                        <div className="grid grid-cols-3 gap-4 lg:sticky lg:top-24">
+                            {photos.map((photo, i) => (
+                                <motion.div
+                                    key={photo.src}
+                                    initial={{ opacity: 0, scale: 0.95 }}
+                                    whileInView={{ opacity: 1, scale: 1 }}
+                                    viewport={{ once: true }}
+                                    transition={{ delay: i * 0.15, duration: 0.5 }}
+                                    className={`relative overflow-hidden rounded-2xl shadow-md ${i === 0 ? "col-span-3 aspect-[4/5]" : "aspect-square"}`}
+                                >
+                                    <Image
+                                        src={photo.src}
+                                        alt={photo.alt}
+                                        fill
+                                        sizes={i === 0 ? "(max-width: 1023px) 100vw, 50vw" : "(max-width: 1023px) 33vw, 17vw"}
+                                        className="object-cover transition-transform duration-700 hover:scale-105"
+                                    />
+                                </motion.div>
+                            ))}
+                        </div>
+                    )}
 
                     {/* RIGHT: Details */}
                     <div className="space-y-8">
@@ -134,122 +139,117 @@ export function LocationAccommodation({
                                 Our rooms are intentionally simple — no excess, no clutter. Just clean sheets, cool air, and the quiet you need for proper recovery. Because tomorrow, you&apos;ve got things to build.
                             </p>
                         </div>
+
+                        {/* Room Rates */}
+                        {rates && rates.tiers.length > 0 && (
+                            <div id="rates" className="mt-4 pt-10 scroll-mt-28">
+                                <div className="flex items-center gap-4 pb-6" style={{ borderBottom: "1px solid #D6DCE5" }}>
+                                    <div className="h-14 w-14 shrink-0 rounded-2xl flex items-center justify-center" style={{ backgroundColor: "#03B1F7" }}>
+                                        <CircleDollarSign className="h-7 w-7 text-white" />
+                                    </div>
+                                    <div>
+                                        <h3 className="font-sora text-xl font-bold" style={{ color: "#333F50" }}>Room Rates</h3>
+                                        <p style={{ color: "#333F50", opacity: 0.7 }}>
+                                            All rooms feature 2 double beds (max {rates.maxGuestsPerRoom} guests per room).
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div className="mt-6 mb-4 flex items-center justify-between gap-4">
+                                    <span className="text-xs font-bold uppercase tracking-[0.2em]" style={{ color: "#03B1F7" }}>
+                                        Price per night
+                                    </span>
+                                    {/* PHP / USD Toggle */}
+                                    <div
+                                        className="inline-flex rounded-full p-1"
+                                        style={{ backgroundColor: "#F0F2F5" }}
+                                        role="group"
+                                        aria-label="Currency selector"
+                                    >
+                                        {(["PHP", "USD"] as CurrencyCode[]).map((code) => (
+                                            <button
+                                                key={code}
+                                                type="button"
+                                                onClick={() => setCurrency(code)}
+                                                className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${
+                                                    currency === code
+                                                        ? "bg-[#0C4A96] text-white shadow-sm"
+                                                        : "text-[#333F50]/70 hover:text-[#333F50]"
+                                                }`}
+                                            >
+                                                {code === "PHP" ? "PHP (₱)" : "USD ($)"}
+                                            </button>
+                                        ))}
+                                    </div>
+                                </div>
+
+                                <div className="grid grid-cols-2 gap-3">
+                                    {rates.tiers.map((tier) => {
+                                        const primary = currency === "PHP" ? formatCurrency(tier.php, "PHP") : formatCurrency(tier.usd, "USD");
+                                        return (
+                                            <div
+                                                key={tier.guests}
+                                                className="rounded-2xl bg-white p-4 sm:p-5 shadow-sm transition-all hover:shadow-md"
+                                                style={{ border: "1px solid #D6DCE5" }}
+                                            >
+                                                <div className="flex items-center gap-2 text-sm font-semibold mb-3" style={{ color: "#0C4A96" }}>
+                                                    <Users className="h-4 w-4 shrink-0" />
+                                                    <span>{tier.guests === 1 ? "1 Person, 1 Room" : `${tier.guests} Persons, 1 Room`}</span>
+                                                </div>
+                                                <div className="flex items-baseline gap-1.5">
+                                                    <span className="font-sora text-2xl font-bold" style={{ color: "#333F50" }}>
+                                                        {primary}
+                                                    </span>
+                                                    <span className="text-xs font-medium" style={{ color: "#333F50", opacity: 0.6 }}>
+                                                        / night
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        );
+                                    })}
+                                </div>
+
+                                {/* Inclusions & CTA */}
+                                <div className="mt-4 flex flex-col gap-5">
+                                    <div className="flex flex-col gap-2 text-sm" style={{ color: "#333F50", opacity: 0.8 }}>
+                                        {rates.indicativeNote && (
+                                            <span className="inline-flex items-start gap-2">
+                                                <Info className="h-4 w-4 shrink-0 mt-0.5" style={{ color: "#03B1F7" }} />
+                                                <span>{rates.indicativeNote}</span>
+                                            </span>
+                                        )}
+                                        <span className="inline-flex items-start gap-2 font-medium">
+                                            <CheckCircle2 className="h-4 w-4 shrink-0 mt-0.5" style={{ color: "#03D2D8" }} />
+                                            <span>{rates.inclusions}</span>
+                                        </span>
+                                        <span className="inline-flex items-start gap-2">
+                                            <Info className="h-4 w-4 shrink-0 mt-0.5" style={{ color: "#E8704F" }} />
+                                            <span>{rates.exclusions}</span>
+                                        </span>
+                                        <span className="inline-flex items-start gap-2">
+                                            <Info className="h-4 w-4 shrink-0 mt-0.5" style={{ color: "#03B1F7" }} />
+                                            <span>{rates.availabilityNote}</span>
+                                        </span>
+                                    </div>
+
+                                    <Link
+                                        href={bookingHref}
+                                        onClick={() =>
+                                            trackEvent("book_now_click", {
+                                                location: locationName || "Work 'n Wave",
+                                                source: "accommodation_rates",
+                                            })
+                                        }
+                                        className="inline-flex items-center justify-center gap-2 self-end rounded-full bg-[#E53652] hover:bg-[#C82D45] px-7 py-3.5 text-sm font-semibold text-white shadow-sm hover:shadow-md transition-all"
+                                    >
+                                        Request a Booking
+                                        <ArrowRight className="h-4 w-4" />
+                                    </Link>
+                                </div>
+                            </div>
+                        )}
                     </div>
                 </div>
-
-                {/* Room Rates Card */}
-                {accommodation.rates && accommodation.rates.tiers.length > 0 && (
-                    <motion.div
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.5 }}
-                        className="mt-16 rounded-3xl bg-white p-8 sm:p-10 shadow-sm"
-                        style={{ border: "1px solid #D6DCE5" }}
-                        id="rates"
-                    >
-                        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-6 mb-8" style={{ borderBottom: "1px solid #D6DCE5" }}>
-                            <div>
-                                <span className="text-xs font-bold uppercase tracking-[0.2em]" style={{ color: "#03B1F7" }}>
-                                    Room Rates
-                                </span>
-                                <h3 className="font-sora text-2xl sm:text-3xl font-bold mt-1" style={{ color: "#333F50" }}>
-                                    Simple Per-Night Pricing
-                                </h3>
-                                <p className="text-sm mt-1" style={{ color: "#333F50", opacity: 0.65 }}>
-                                    All rooms feature 2 double beds (max {accommodation.rates.maxGuestsPerRoom} guests per room).
-                                </p>
-                            </div>
-
-                            {/* PHP / USD Toggle */}
-                            <div
-                                className="inline-flex rounded-full p-1 self-start sm:self-center"
-                                style={{ backgroundColor: "#F0F2F5" }}
-                                role="group"
-                                aria-label="Currency selector"
-                            >
-                                {(["PHP", "USD"] as CurrencyCode[]).map((code) => (
-                                    <button
-                                        key={code}
-                                        type="button"
-                                        onClick={() => setCurrency(code)}
-                                        className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${
-                                            currency === code
-                                                ? "bg-[#0C4A96] text-white shadow-sm"
-                                                : "text-[#333F50]/70 hover:text-[#333F50]"
-                                        }`}
-                                    >
-                                        {code === "PHP" ? "PHP (₱)" : "USD ($)"}
-                                    </button>
-                                ))}
-                            </div>
-                        </div>
-
-                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                            {accommodation.rates.tiers.map((tier) => {
-                                const primary = currency === "PHP" ? formatCurrency(tier.php, "PHP") : formatCurrency(tier.usd, "USD");
-                                const secondary = currency === "PHP" ? formatCurrency(tier.usd, "USD") : formatCurrency(tier.php, "PHP");
-                                return (
-                                    <div
-                                        key={tier.guests}
-                                        className="rounded-2xl p-6 flex flex-col justify-between transition-all hover:shadow-md"
-                                        style={{ backgroundColor: "#FAF8F5", border: "1px solid #D6DCE5" }}
-                                    >
-                                        <div className="flex items-center gap-2 text-sm font-semibold mb-4" style={{ color: "#0C4A96" }}>
-                                            <Users className="h-4 w-4" />
-                                            <span>{tier.guests === 1 ? "1 Person, 1 Room" : `${tier.guests} Persons, 1 Room`}</span>
-                                        </div>
-                                        <div>
-                                            <div className="flex items-baseline gap-1.5">
-                                                <span className="font-sora text-3xl font-bold" style={{ color: "#333F50" }}>
-                                                    {primary}
-                                                </span>
-                                                <span className="text-xs font-medium" style={{ color: "#333F50", opacity: 0.6 }}>
-                                                    / night
-                                                </span>
-                                            </div>
-                                            <p className="text-xs mt-1 font-medium" style={{ color: "#333F50", opacity: 0.5 }}>
-                                                {secondary} / night
-                                            </p>
-                                        </div>
-                                    </div>
-                                );
-                            })}
-                        </div>
-
-                        {/* Inclusions & CTA */}
-                        <div className="mt-8 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 pt-6" style={{ borderTop: "1px solid #D6DCE5" }}>
-                            <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm" style={{ color: "#333F50", opacity: 0.8 }}>
-                                <span className="inline-flex items-center gap-2 font-medium">
-                                    <CheckCircle2 className="h-4 w-4" style={{ color: "#03D2D8" }} />
-                                    {accommodation.rates.inclusions}
-                                </span>
-                                <span className="inline-flex items-center gap-2">
-                                    <Info className="h-4 w-4" style={{ color: "#E8704F" }} />
-                                    {accommodation.rates.exclusions}
-                                </span>
-                                <span className="inline-flex items-center gap-2">
-                                    <Info className="h-4 w-4" style={{ color: "#03B1F7" }} />
-                                    {accommodation.rates.availabilityNote}
-                                </span>
-                            </div>
-
-                            <Link
-                                href={bookingHref}
-                                onClick={() =>
-                                    trackEvent("book_now_click", {
-                                        location: locationName || "Work 'n Wave",
-                                        source: "accommodation_rates",
-                                    })
-                                }
-                                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#E53652] hover:bg-[#C82D45] px-7 py-3.5 text-sm font-semibold text-white shadow-sm hover:shadow-md transition-all shrink-0"
-                            >
-                                Request a Booking
-                                <ArrowRight className="h-4 w-4" />
-                            </Link>
-                        </div>
-                    </motion.div>
-                )}
             </div>
         </section>
     );

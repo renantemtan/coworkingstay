@@ -1,17 +1,18 @@
 "use client";
 
-import { GalleryItem } from "@/types/content";
+import type { LocationPhoto } from "@/types/content";
 import Image from "next/image";
 import { motion } from "framer-motion";
 
 interface LocationGalleryProps {
-    gallery?: GalleryItem[];
+    gallery?: LocationPhoto[];
+    note?: string;
 }
 
-export function LocationGallery({ gallery }: LocationGalleryProps) {
-    if (!gallery || gallery.length === 0) return null;
+const GALLERY_SIZES = "(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw";
 
-    const displayPhotos = gallery.slice(0, 6);
+export function LocationGallery({ gallery, note }: LocationGalleryProps) {
+    if (!gallery || gallery.length === 0) return null;
 
     return (
         <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white" id="gallery">
@@ -32,39 +33,42 @@ export function LocationGallery({ gallery }: LocationGalleryProps) {
                     </p>
                 </motion.div>
 
-                <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4 md:gap-6 auto-rows-[180px] sm:auto-rows-[220px] md:auto-rows-[280px]">
-                    {displayPhotos.map((item, index) => {
-                        // First photo and fourth photo span 2 rows/cols for visual rhythm
-                        const spanClass =
-                            index === 0 ? "col-span-2 row-span-2" :
-                                index === 3 ? "col-span-2 md:col-span-1 row-span-2" :
-                                    "col-span-1 row-span-1";
-
+                {note && (
+                    <p className="mb-6 text-left text-xs italic md:mb-8" style={{ color: "#333F50", opacity: 0.6 }}>
+                        {note}
+                    </p>
+                )}
+                {/* Masonry: photos keep their natural proportions (portrait and landscape mix) */}
+                <div className="columns-1 gap-4 sm:columns-2 lg:columns-3 md:gap-6">
+                    {gallery.map((photo, index) => {
+                        const hasSize = Boolean(photo.width && photo.height);
                         return (
                             <motion.div
-                                key={index}
-                                initial={{ opacity: 0, scale: 0.95 }}
+                                key={photo.src}
+                                initial={{ opacity: 0, scale: 0.97 }}
                                 whileInView={{ opacity: 1, scale: 1 }}
-                                viewport={{ once: true }}
-                                transition={{ delay: index * 0.08, duration: 0.5 }}
-                                className={`relative rounded-2xl overflow-hidden group ${spanClass}`}
+                                viewport={{ once: true, margin: "0px 0px -40px 0px" }}
+                                transition={{ delay: (index % 3) * 0.08, duration: 0.5 }}
+                                className={`group relative mb-4 break-inside-avoid overflow-hidden rounded-2xl md:mb-6 ${hasSize ? "" : "aspect-[4/3]"}`}
                             >
-                                <Image
-                                    src={item.src}
-                                    alt={item.alt}
-                                    fill
-                                    className="object-cover transition-transform duration-700 group-hover:scale-110"
-                                />
-                                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors duration-300 flex items-end p-4 sm:p-6">
-                                    <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                                        <span
-                                            className="inline-block rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white"
-                                            style={{ backgroundColor: "rgba(0,0,0,0.5)", backdropFilter: "blur(4px)" }}
-                                        >
-                                            {item.label}
-                                        </span>
-                                    </div>
-                                </div>
+                                {hasSize ? (
+                                    <Image
+                                        src={photo.src}
+                                        alt={photo.alt}
+                                        width={photo.width}
+                                        height={photo.height}
+                                        sizes={GALLERY_SIZES}
+                                        className="h-auto w-full transition-transform duration-700 group-hover:scale-105"
+                                    />
+                                ) : (
+                                    <Image
+                                        src={photo.src}
+                                        alt={photo.alt}
+                                        fill
+                                        sizes={GALLERY_SIZES}
+                                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                                    />
+                                )}
                             </motion.div>
                         );
                     })}

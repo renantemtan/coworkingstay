@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
@@ -36,11 +37,15 @@ export function HeroSection({ identity }: HeroSectionProps) {
   };
 
   return (
-    <section className="relative flex min-h-screen items-center justify-center overflow-hidden">
+    <section className="relative flex min-h-screen supports-[min-height:100svh]:min-h-[100svh] items-center justify-center overflow-hidden py-16 pb-20 sm:py-20">
       {/* Background Image */}
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: 'url(/hero-bg.webp)' }}
+      <Image
+        src="/photos/home/lake-blue-sky-and-islands-03-sunrise-v5.webp"
+        alt="Sunrise over calm blue waters and lush green islands"
+        fill
+        priority
+        sizes="100vw"
+        className="object-cover object-bottom"
       />
       {/* Blue-toned professional overlay */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#0C4A96]/50 via-[#0C4A96]/35 to-[#0C4A96]/55" />
@@ -65,6 +70,9 @@ export function HeroSection({ identity }: HeroSectionProps) {
             <img
               src="/logos/cws_logo_black_lightborder.svg"
               alt="CoWorkingStay"
+              width={276}
+              height={193}
+              decoding="async"
               className="h-20 w-auto sm:h-28 lg:h-32"
             />
             <h1 className="font-sora text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl sm:text-left">

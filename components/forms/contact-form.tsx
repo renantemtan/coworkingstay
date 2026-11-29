@@ -162,6 +162,19 @@ export function ContactForm({
     }
   }, [bookingConfirmation, inquirySubmitted, bookingError, inquiryError]);
 
+  const isFormBusy = bookingSubmitting || isSubmitting;
+
+  // Warn user if they try to refresh or close the tab while a submission is in flight
+  useEffect(() => {
+    if (!isFormBusy) return;
+    const handleBeforeUnload = (event: BeforeUnloadEvent) => {
+      event.preventDefault();
+      event.returnValue = '';
+    };
+    window.addEventListener('beforeunload', handleBeforeUnload);
+    return () => window.removeEventListener('beforeunload', handleBeforeUnload);
+  }, [isFormBusy]);
+
   const maxGuestsForRooms = rooms * WORK_N_WAVE_PRICING.maxGuestsPerRoom;
   const nights = calculateNights(checkInDate, checkOutDate);
   const estimate = calculateStayEstimate({ rooms, guests, nights });
@@ -310,9 +323,10 @@ export function ContactForm({
         <button
           type="button"
           role="tab"
+          disabled={isFormBusy}
           aria-selected={mode === 'booking'}
           onClick={() => setMode('booking')}
-          className={`flex items-center justify-center gap-2 rounded-xl py-3 px-4 text-sm font-sora font-semibold transition-all ${
+          className={`flex items-center justify-center gap-2 rounded-xl py-3 px-4 text-sm font-sora font-semibold transition-all disabled:opacity-60 disabled:cursor-not-allowed ${
             mode === 'booking'
               ? 'bg-white text-[#0C4A96] shadow-sm'
               : 'text-slate-600 hover:text-slate-900'
@@ -324,9 +338,10 @@ export function ContactForm({
         <button
           type="button"
           role="tab"
+          disabled={isFormBusy}
           aria-selected={mode === 'inquiry'}
           onClick={() => setMode('inquiry')}
-          className={`flex items-center justify-center gap-2 rounded-xl py-3 px-4 text-sm font-sora font-semibold transition-all ${
+          className={`flex items-center justify-center gap-2 rounded-xl py-3 px-4 text-sm font-sora font-semibold transition-all disabled:opacity-60 disabled:cursor-not-allowed ${
             mode === 'inquiry'
               ? 'bg-white text-[#0C4A96] shadow-sm'
               : 'text-slate-600 hover:text-slate-900'
@@ -564,12 +579,20 @@ export function ContactForm({
                     {amountIn(currency, estimate.depositPhp, estimate.depositUsd)}
                   </span>
                 </div>
-                <p className="text-[11px] text-slate-500 flex items-start gap-1.5 pt-1">
-                  <Info className="h-3.5 w-3.5 shrink-0 mt-0.5 text-[#03B1F7]" />
-                  <span>
-                    Per night, includes coworking space access. No breakfast included. Subject to room availability.
-                  </span>
-                </p>
+                <div className="pt-1 space-y-1.5">
+                  <p className="text-[11px] text-slate-500 flex items-start gap-1.5">
+                    <Info className="h-3.5 w-3.5 shrink-0 mt-0.5 text-[#03B1F7]" />
+                    <span>
+                      {WORK_N_WAVE_PRICING.indicativeNote}
+                    </span>
+                  </p>
+                  <p className="text-[11px] text-slate-500 flex items-start gap-1.5">
+                    <Info className="h-3.5 w-3.5 shrink-0 mt-0.5 text-[#03B1F7]" />
+                    <span>
+                      Per night, includes coworking space access. No breakfast included. Subject to room availability.
+                    </span>
+                  </p>
+                </div>
               </div>
             )}
 
@@ -661,7 +684,20 @@ export function ContactForm({
               </label>
             </div>
 
-            <div className="mt-auto pt-2">
+            <div className="mt-auto pt-2 space-y-3">
+              {bookingSubmitting && (
+                <div
+                  role="status"
+                  aria-live="polite"
+                  className="rounded-xl border border-[#03B1F7]/30 bg-[#EEF7FF] px-4 py-3 flex items-start gap-3 text-xs sm:text-sm text-[#0C4A96] font-inter animate-in fade-in duration-200"
+                >
+                  <Loader2 className="h-4 w-4 text-[#03B1F7] animate-spin shrink-0 mt-0.5" />
+                  <p className="leading-relaxed">
+                    <span className="font-semibold">Submitting your booking request…</span> This may take a few moments while we record your details and send your confirmation email. Please do not refresh or close this page.
+                  </p>
+                </div>
+              )}
+
               <Button
                 type="submit"
                 size="lg"
@@ -821,7 +857,20 @@ export function ContactForm({
             )}
           </div>
 
-          <div className="mt-auto pt-4">
+          <div className="mt-auto pt-4 space-y-3">
+            {isSubmitting && (
+              <div
+                role="status"
+                aria-live="polite"
+                className="rounded-xl border border-[#03B1F7]/30 bg-[#EEF7FF] px-4 py-3 flex items-start gap-3 text-xs sm:text-sm text-[#0C4A96] font-inter animate-in fade-in duration-200"
+              >
+                <Loader2 className="h-4 w-4 text-[#03B1F7] animate-spin shrink-0 mt-0.5" />
+                <p className="leading-relaxed">
+                  <span className="font-semibold">Sending your message…</span> This may take a few moments while we deliver your inquiry and confirmation email. Please do not refresh or close this page.
+                </p>
+              </div>
+            )}
+
             <Button
               type="submit"
               size="lg"
@@ -873,6 +922,7 @@ export function ContactForm({
           </div>
 
           <div className="rounded-xl bg-slate-50 border border-slate-200/80 p-3.5 text-xs text-slate-600 space-y-1 font-inter">
+            <p>• {WORK_N_WAVE_PRICING.indicativeNote}</p>
             <p>• {WORK_N_WAVE_PRICING.inclusions}.</p>
             <p>• {WORK_N_WAVE_PRICING.exclusions}.</p>
             <p>• {WORK_N_WAVE_PRICING.availabilityNote}.</p>

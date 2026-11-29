@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import {
   Dialog,
@@ -13,7 +13,7 @@ import {
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { CheckCircle2, ChevronDown, Check, AlertCircle } from 'lucide-react';
+import { CheckCircle2, ChevronDown, Check, AlertCircle, Loader2 } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
 import {
   Popover,
@@ -29,7 +29,6 @@ import {
   CommandList,
   CommandSeparator,
 } from '@/components/ui/command';
-import { cn } from '@/lib/utils';
 import countriesData from '@/data/countries.json';
 
 interface Country {
@@ -54,12 +53,6 @@ const mainCountries = allCountries
   .sort((a, b) => a.name.localeCompare(b.name));
 
 const otherCountry: Country = { name: 'Other', iso: 'OTH', iso2: 'un', prefix: '' };
-
-const sortedCountries = [
-  ...top5Countries,
-  ...mainCountries,
-  otherCountry
-];
 
 interface WaitlistModalProps {
   isOpen: boolean;
@@ -130,7 +123,18 @@ export function WaitlistModal({ isOpen, onClose, locationName }: WaitlistModalPr
     }
   };
 
+  useEffect(() => {
+    if (!loading) return;
+    const handleBeforeUnload = (event: BeforeUnloadEvent) => {
+      event.preventDefault();
+      event.returnValue = '';
+    };
+    window.addEventListener('beforeunload', handleBeforeUnload);
+    return () => window.removeEventListener('beforeunload', handleBeforeUnload);
+  }, [loading]);
+
   const handleClose = () => {
+    if (loading) return;
     onClose();
     // Reset state after animation
     setTimeout(() => {
@@ -146,7 +150,15 @@ export function WaitlistModal({ isOpen, onClose, locationName }: WaitlistModalPr
 
   return (
     <Dialog open={isOpen} onOpenChange={handleClose}>
-      <DialogContent className="sm:max-w-[425px] rounded-[2rem] border-none shadow-2xl overflow-hidden">
+      <DialogContent
+        onInteractOutside={(e) => {
+          if (loading) e.preventDefault();
+        }}
+        onEscapeKeyDown={(e) => {
+          if (loading) e.preventDefault();
+        }}
+        className="sm:max-w-[425px] rounded-[2rem] border-none shadow-2xl overflow-hidden"
+      >
         {!submitted ? (
           <>
             <DialogHeader>
@@ -363,10 +375,24 @@ export function WaitlistModal({ isOpen, onClose, locationName }: WaitlistModalPr
                 </label>
               </div>
 
+              {loading && (
+                <div
+                  role="status"
+                  aria-live="polite"
+                  className="rounded-xl border border-[#03B1F7]/30 bg-[#EEF7FF] px-3.5 py-3 flex items-start gap-2.5 text-xs text-[#0C4A96] font-inter animate-in fade-in duration-200"
+                >
+                  <Loader2 className="h-4 w-4 text-[#03B1F7] animate-spin shrink-0 mt-0.5" />
+                  <p className="leading-relaxed">
+                    <span className="font-semibold">Adding you to the waitlist…</span> This may take a few moments. Please keep this window open and do not refresh the page.
+                  </p>
+                </div>
+              )}
+
               <DialogFooter className="flex flex-col sm:flex-row gap-3 pt-2">
                 <Button 
                   type="button" 
                   variant="outline"
+                  disabled={loading}
                   onClick={handleClose}
                   className="w-full sm:w-1/2 rounded-xl py-6 font-semibold font-inter"
                 >
@@ -377,7 +403,14 @@ export function WaitlistModal({ isOpen, onClose, locationName }: WaitlistModalPr
                   disabled={loading}
                   className="w-full sm:w-1/2 bg-[#03B1F7] hover:bg-[#029ADE] text-white rounded-xl py-6 font-bold font-inter shadow-md hover:shadow-lg transition-all"
                 >
-                  {loading ? 'Submitting...' : 'Join Now'}
+                  {loading ? (
+                    <span className="inline-flex items-center gap-2">
+                      <Loader2 className="h-4 w-4 animate-spin" />
+                      Joining...
+                    </span>
+                  ) : (
+                    'Join Now'
+                  )}
                 </Button>
               </DialogFooter>
             </form>

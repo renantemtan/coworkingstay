@@ -8,6 +8,21 @@ export const metadata: Metadata = {
   title: 'Policies — CoWorkingStay Guidelines',
   description:
     'Read CoWorkingStay policies including our community guidelines, terms of service, and booking & cancellation guidelines.',
+  openGraph: {
+    title: 'Policies — CoWorkingStay Guidelines | CoWorkingStay',
+    description:
+      'Read CoWorkingStay policies including our community guidelines, terms of service, and booking & cancellation guidelines.',
+    url: '/policies',
+    type: 'website',
+    images: ['/opengraph-image'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Policies — CoWorkingStay Guidelines | CoWorkingStay',
+    description:
+      'Read CoWorkingStay policies including our community guidelines, terms of service, and booking & cancellation guidelines.',
+    images: ['/opengraph-image'],
+  },
   alternates: {
     canonical: '/policies',
   },

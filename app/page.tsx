@@ -11,9 +11,9 @@ import { ContactSection } from '@/components/sections/contact-section';
 import { OrganizationSchema } from '@/components/seo/structured-data';
 
 export async function generateMetadata(): Promise<Metadata> {
-  const brand = await getBrandConfig();
   return {
-    description: brand.identity.mainTag,
+    description:
+      'Coworking-first hotels in the Philippines — Puerto Galera, Cavinti Laguna, and La Union. Built for focus with high-speed Wi-Fi and 24/7 power backup.',
     alternates: {
       canonical: '/',
     },

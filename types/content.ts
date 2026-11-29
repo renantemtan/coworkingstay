@@ -61,11 +61,18 @@ export interface SocialLinks {
   twitter?: string;
 }
 
+export interface PhoneContactItem {
+  number: string;
+  channels: string;
+}
+
 export interface LocationContact {
   email: string;
   number: string;
+  phones?: PhoneContactItem[];
   messenger?: string;
   landline?: string;
+  hideLandline?: boolean;
   socials?: SocialLinks;
 }
 
@@ -76,10 +83,12 @@ export interface LocationCapabilities {
   coworkingSpaces?: boolean;
 }
 
-export interface GalleryItem {
+export interface LocationPhoto {
   src: string;
   alt: string;
-  label: 'real' | 'concept' | 'lifestyle';
+  caption?: string;
+  width?: number;
+  height?: number;
 }
 
 export interface FaqItem {
@@ -95,7 +104,8 @@ export interface CoworkingDetails {
   disclaimer: string;
   whatToBring?: string;
   activities: string[];
-  photos: string[]; // URLs for placeholders
+  photoNote?: string; // Small italic note shown beneath the coworking photos
+  photos: LocationPhoto[];
 }
 
 export interface RoomRateTier {
@@ -106,6 +116,7 @@ export interface RoomRateTier {
 
 export interface RoomRates {
   unit: string;
+  indicativeNote?: string;
   inclusions: string;
   exclusions: string;
   maxRoomsPerRequest: number;
@@ -119,7 +130,7 @@ export interface AccommodationDetails {
   amenities: string[];
   description: string;
   rates?: RoomRates;
-  photos: string[]; // URLs for placeholders
+  photos: LocationPhoto[];
 }
 
 export interface GettingHere {
@@ -166,6 +177,7 @@ export interface Location {
   description?: string;
   overviewHighlights?: string[]; // For Overview section
   image: string; // Hero Background Image
+  overviewPhoto?: LocationPhoto;
   logoUrl?: string; // Location specific logo
   amenities: string[];
   rooms?: string;
@@ -178,10 +190,12 @@ export interface Location {
   activitiesDescription?: string;
   activitiesDisclaimer?: string;
   activities?: { category: string; items: string[] }[];
+  activityPhotos?: LocationPhoto[];
 
   targetActivities?: string[]; // Additional activities for Target Market section
 
-  gallery?: GalleryItem[];
+  gallery?: LocationPhoto[];
+  galleryNote?: string; // Small italic note shown above the gallery photos
   gettingHere?: GettingHere;
   locationPolicies?: LocationPolicies;
 
@@ -232,7 +246,9 @@ export interface ContactPage {
   description: string;
   contactInfo: {
     mobile: string;
+    phones?: PhoneContactItem[];
     landline?: string;
+    hideLandline?: boolean;
     email: string;
     address: string;
     socials?: SocialLinks;
@@ -273,7 +289,9 @@ export interface SiteConfig {
     ogImage: string;
     contact: {
       mobile: string;
+      phones?: PhoneContactItem[];
       landline?: string;
+      hideLandline?: boolean;
       email: string;
     };
     socials?: SocialLinks;

@@ -13,6 +13,21 @@ export const metadata: Metadata = {
   title: 'Contact Us — Inquiries, Bookings & Partnerships',
   description:
     'Reach the CoWorkingStay team for bookings, coworking inquiries, partnership opportunities, or help planning your workation in the Philippines.',
+  openGraph: {
+    title: 'Contact Us — Inquiries, Bookings & Partnerships | CoWorkingStay',
+    description:
+      'Reach the CoWorkingStay team for bookings, coworking inquiries, partnership opportunities, or help planning your workation in the Philippines.',
+    url: '/contact',
+    type: 'website',
+    images: ['/opengraph-image'],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Contact Us — Inquiries, Bookings & Partnerships | CoWorkingStay',
+    description:
+      'Reach the CoWorkingStay team for bookings, coworking inquiries, partnership opportunities, or help planning your workation in the Philippines.',
+    images: ['/opengraph-image'],
+  },
   alternates: {
     canonical: '/contact',
   },
@@ -68,25 +83,56 @@ export default async function ContactPage(props: ContactPageProps) {
                   </a>
                 </Card>
 
-                <Card className="px-4 py-6 border-none shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-[0_4px_32px_rgba(0,0,0,0.05)] transition-all flex flex-col items-center text-center rounded-2xl md:px-2 lg:px-2">
-                  <div className="h-12 w-12 rounded-xl flex items-center justify-center mb-4 bg-[#03B1F7]/5 text-[#03B1F7]">
-                    <Phone className="h-5 w-5" />
-                  </div>
-                  <h3 className="text-[10px] sm:text-xs font-bold text-muted-foreground/70 mb-1 font-inter tracking-wider uppercase leading-snug">Mobile • WhatsApp • Viber • Telegram</h3>
-                  <a href={`tel:${contact.contactInfo.mobile}`} className="font-inter font-semibold text-foreground hover:text-[#03B1F7] transition-colors whitespace-nowrap text-[13px] sm:text-sm lg:text-[13px] xl:text-sm">
-                    {contact.contactInfo.mobile}
-                  </a>
-                </Card>
+                {(contact.contactInfo.phones && contact.contactInfo.phones.length > 0
+                  ? contact.contactInfo.phones
+                  : [
+                      {
+                        number: contact.contactInfo.mobile,
+                        channels: 'Mobile Call • SMS • WhatsApp • Viber • Telegram',
+                      },
+                    ]
+                ).map((phoneItem, idx) => {
+                  const isSecond = idx % 2 === 1;
+                  return (
+                    <Card
+                      key={phoneItem.number}
+                      className="px-4 py-6 border-none shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-[0_4px_32px_rgba(0,0,0,0.05)] transition-all flex flex-col items-center text-center rounded-2xl"
+                    >
+                      <div
+                        className={`h-12 w-12 rounded-xl flex items-center justify-center mb-4 ${
+                          isSecond
+                            ? 'bg-[#03D2D8]/5 text-[#03D2D8]'
+                            : 'bg-[#03B1F7]/5 text-[#03B1F7]'
+                        }`}
+                      >
+                        <Phone className="h-5 w-5" />
+                      </div>
+                      <h3 className="text-[10px] sm:text-xs lg:text-[10px] xl:text-xs font-bold text-muted-foreground/70 mb-1.5 font-inter tracking-wider uppercase leading-snug">
+                        {phoneItem.channels}
+                      </h3>
+                      <a
+                        href={`tel:${phoneItem.number.replace(/\s/g, '')}`}
+                        className={`font-inter font-semibold text-foreground transition-colors whitespace-nowrap text-[13px] sm:text-sm lg:text-[13px] xl:text-sm ${
+                          isSecond ? 'hover:text-[#03D2D8]' : 'hover:text-[#03B1F7]'
+                        }`}
+                      >
+                        {phoneItem.number}
+                      </a>
+                    </Card>
+                  );
+                })}
 
-                <Card className="px-4 py-6 border-none shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-[0_4px_32px_rgba(0,0,0,0.05)] transition-all flex flex-col items-center text-center rounded-2xl">
-                  <div className="h-12 w-12 rounded-xl flex items-center justify-center mb-4 bg-[#03D2D8]/5 text-[#03D2D8]">
-                    <Phone className="h-5 w-5" />
-                  </div>
-                  <h3 className="text-xs font-bold text-muted-foreground/70 mb-1 font-inter tracking-wider uppercase">Landline</h3>
-                  <a href={`tel:${contact.contactInfo.landline}`} className="font-inter font-semibold text-foreground hover:text-[#03D2D8] transition-colors whitespace-nowrap text-[13px] sm:text-sm lg:text-[13px] xl:text-sm">
-                    {contact.contactInfo.landline}
-                  </a>
-                </Card>
+                {!contact.contactInfo.hideLandline && contact.contactInfo.landline && (
+                  <Card className="px-4 py-6 border-none shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-[0_4px_32px_rgba(0,0,0,0.05)] transition-all flex flex-col items-center text-center rounded-2xl">
+                    <div className="h-12 w-12 rounded-xl flex items-center justify-center mb-4 bg-[#03D2D8]/5 text-[#03D2D8]">
+                      <Phone className="h-5 w-5" />
+                    </div>
+                    <h3 className="text-xs font-bold text-muted-foreground/70 mb-1 font-inter tracking-wider uppercase">Landline</h3>
+                    <a href={`tel:${contact.contactInfo.landline.replace(/\s/g, '')}`} className="font-inter font-semibold text-foreground hover:text-[#03D2D8] transition-colors whitespace-nowrap text-[13px] sm:text-sm lg:text-[13px] xl:text-sm">
+                      {contact.contactInfo.landline}
+                    </a>
+                  </Card>
+                )}
               </div>
 
               {/* Contact Form (Main Column) */}

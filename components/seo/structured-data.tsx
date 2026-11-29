@@ -21,6 +21,33 @@ export async function OrganizationSchema() {
     const primaryContact = brand.locations.find(l => l.contact?.email)?.contact;
     const liveSocialUrls = getLiveSocialEntries(primaryContact?.socials).map((s) => s.url);
 
+    const phoneNumbers =
+        primaryContact?.phones && primaryContact.phones.length > 0
+            ? primaryContact.phones.map((p) => p.number)
+            : primaryContact?.number && primaryContact.number !== 'TBD'
+            ? [primaryContact.number]
+            : [];
+
+    const contactPoints =
+        phoneNumbers.length > 0
+            ? phoneNumbers.map((tel) => ({
+                  '@type': 'ContactPoint',
+                  telephone: tel,
+                  contactType: 'customer service',
+                  email: primaryContact?.email,
+                  availableLanguage: ['English', 'Filipino'],
+              }))
+            : primaryContact?.email
+            ? [
+                  {
+                      '@type': 'ContactPoint',
+                      contactType: 'customer service',
+                      email: primaryContact.email,
+                      availableLanguage: ['English', 'Filipino'],
+                  },
+              ]
+            : undefined;
+
     const data = {
         '@context': 'https://schema.org',
         '@type': 'Organization',
@@ -28,13 +55,7 @@ export async function OrganizationSchema() {
         url: 'https://coworkingstay.com',
         logo: 'https://coworkingstay.com/logos/coworkingstay_logo.svg',
         description: brand.identity.mission,
-        contactPoint: primaryContact ? {
-            '@type': 'ContactPoint',
-            telephone: primaryContact.number !== 'TBD' ? primaryContact.number : undefined,
-            contactType: 'customer service',
-            email: primaryContact.email,
-            availableLanguage: ['English', 'Filipino'],
-        } : undefined,
+        contactPoint: contactPoints,
         ...(liveSocialUrls.length > 0 ? { sameAs: liveSocialUrls } : {}),
         areaServed: {
             '@type': 'Country',
@@ -79,7 +100,8 @@ export function LocalBusinessSchema({
         image: image
             ? `https://coworkingstay.com${image}`
             : `https://coworkingstay.com/locations/${slug}/opengraph-image`,
-        priceRange: '$$',
+        priceRange: isOperational ? '₱2,890 - ₱5,890' : '$$',
+        ...(isOperational ? { checkinTime: '14:00', checkoutTime: '11:00' } : {}),
         ...(email ? { email } : {}),
         ...(telephone && telephone.toUpperCase() !== 'TBD' ? { telephone } : {}),
         address: address

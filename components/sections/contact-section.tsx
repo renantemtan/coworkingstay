@@ -26,7 +26,7 @@ export function ContactSection({ location }: ContactSectionProps) {
                     </p>
                 </div>
 
-                <div className="grid gap-6 grid-cols-1 sm:grid-cols-3 max-w-4xl mx-auto">
+                <div className="grid gap-6 grid-cols-1 md:grid-cols-3 max-w-4xl mx-auto">
                     {/* Email */}
                     {contact?.email && (
                         <a
@@ -38,29 +38,48 @@ export function ContactSection({ location }: ContactSectionProps) {
                             </div>
                             <div>
                                 <p className="text-xs font-semibold text-gray-400 tracking-wider">Email</p>
-                                <p className="mt-1 text-sm font-medium text-gray-900 whitespace-nowrap">{contact.email}</p>
+                                <p className="mt-1 text-sm md:text-xs lg:text-sm font-medium text-gray-900 whitespace-nowrap">{contact.email}</p>
                             </div>
                         </a>
                     )}
 
-                    {/* Mobile / WhatsApp */}
-                    {contact?.number && (
-                        <a
-                            href={`tel:${contact.number.replace(/\s/g, '')}`}
-                            className="flex flex-col items-center gap-3 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-gray-900/5 hover:shadow-md transition-shadow text-center"
-                        >
-                            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#03B1F7]/10 text-[#03B1F7]">
-                                <Phone className="h-5 w-5" />
-                            </div>
-                            <div>
-                                <p className="text-xs font-semibold text-gray-400 tracking-wider">Mobile • WhatsApp • Viber • Telegram</p>
-                                <p className="mt-1 text-sm font-medium text-gray-900">{contact.number}</p>
-                            </div>
-                        </a>
-                    )}
+                    {/* Mobile Numbers */}
+                    {(contact?.phones && contact.phones.length > 0
+                        ? contact.phones
+                        : contact?.number && contact.number !== 'TBD'
+                        ? [{ number: contact.number, channels: 'Mobile Call • SMS • WhatsApp • Viber • Telegram' }]
+                        : []
+                    ).map((phoneItem, idx) => {
+                        const isSecond = idx % 2 === 1;
+                        return (
+                            <a
+                                key={phoneItem.number}
+                                href={`tel:${phoneItem.number.replace(/\s/g, '')}`}
+                                className="flex flex-col items-center gap-3 rounded-2xl bg-white px-4 py-6 shadow-sm ring-1 ring-gray-900/5 hover:shadow-md transition-shadow text-center"
+                            >
+                                <div
+                                    className={`flex h-12 w-12 items-center justify-center rounded-xl ${
+                                        isSecond
+                                            ? 'bg-[#03D2D8]/10 text-[#03D2D8]'
+                                            : 'bg-[#03B1F7]/10 text-[#03B1F7]'
+                                    }`}
+                                >
+                                    <Phone className="h-5 w-5" />
+                                </div>
+                                <div>
+                                    <p className="text-xs font-semibold text-gray-400 tracking-wider leading-relaxed">
+                                        {phoneItem.channels}
+                                    </p>
+                                    <p className="mt-1 text-sm font-medium text-gray-900 whitespace-nowrap">
+                                        {phoneItem.number}
+                                    </p>
+                                </div>
+                            </a>
+                        );
+                    })}
 
                     {/* Landline */}
-                    {contact?.landline && (
+                    {!contact?.hideLandline && contact?.landline && (
                         <a
                             href={`tel:${contact.landline.replace(/\s/g, '')}`}
                             className="flex flex-col items-center gap-3 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-gray-900/5 hover:shadow-md transition-shadow text-center"
