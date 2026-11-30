@@ -73,15 +73,20 @@ export default async function ContactPage(props: ContactPageProps) {
             <div className="grid gap-8 lg:grid-cols-3">
               {/* Contact Info (Left Column) */}
               <div className="space-y-5">
-                <Card className="px-4 py-6 border-none shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-[0_4px_32px_rgba(0,0,0,0.05)] transition-all flex flex-col items-center text-center rounded-2xl">
-                  <div className="h-12 w-12 rounded-xl flex items-center justify-center mb-4 bg-[#0C4A96]/5 text-[#0C4A96]">
-                    <Mail className="h-5 w-5" />
-                  </div>
-                  <h3 className="text-xs font-bold text-muted-foreground/70 mb-1 font-inter tracking-wider uppercase">Email</h3>
-                  <a href={`mailto:${contact.contactInfo.email}`} className="font-inter font-semibold text-foreground hover:text-[#0C4A96] transition-colors whitespace-nowrap text-[13px] sm:text-sm lg:text-[13px] xl:text-sm">
-                    {contact.contactInfo.email}
-                  </a>
-                </Card>
+                <a
+                  href={`mailto:${contact.contactInfo.email}`}
+                  className="block group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0C4A96] rounded-2xl"
+                >
+                  <Card className="px-4 py-6 border-none shadow-[0_4px_24px_rgba(0,0,0,0.03)] group-hover:shadow-[0_4px_32px_rgba(0,0,0,0.08)] transition-all flex flex-col items-center text-center rounded-2xl">
+                    <div className="h-12 w-12 rounded-xl flex items-center justify-center mb-4 bg-[#0C4A96]/5 text-[#0C4A96] group-hover:bg-[#0C4A96]/15 transition-colors">
+                      <Mail className="h-5 w-5" />
+                    </div>
+                    <h3 className="text-xs font-bold text-muted-foreground/70 mb-1 font-inter tracking-wider uppercase">Email</h3>
+                    <span className="font-inter font-semibold text-foreground group-hover:text-[#0C4A96] transition-colors whitespace-nowrap text-[13px] sm:text-sm lg:text-[13px] xl:text-sm">
+                      {contact.contactInfo.email}
+                    </span>
+                  </Card>
+                </a>
 
                 {(contact.contactInfo.phones && contact.contactInfo.phones.length > 0
                   ? contact.contactInfo.phones
@@ -94,44 +99,53 @@ export default async function ContactPage(props: ContactPageProps) {
                 ).map((phoneItem, idx) => {
                   const isSecond = idx % 2 === 1;
                   return (
-                    <Card
+                    <a
                       key={phoneItem.number}
-                      className="px-4 py-6 border-none shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-[0_4px_32px_rgba(0,0,0,0.05)] transition-all flex flex-col items-center text-center rounded-2xl"
+                      href={`tel:${phoneItem.number.replace(/\s/g, '')}`}
+                      className={`block group focus:outline-none focus-visible:ring-2 rounded-2xl ${
+                        isSecond ? 'focus-visible:ring-[#03D2D8]' : 'focus-visible:ring-[#03B1F7]'
+                      }`}
                     >
-                      <div
-                        className={`h-12 w-12 rounded-xl flex items-center justify-center mb-4 ${
-                          isSecond
-                            ? 'bg-[#03D2D8]/5 text-[#03D2D8]'
-                            : 'bg-[#03B1F7]/5 text-[#03B1F7]'
-                        }`}
-                      >
-                        <Phone className="h-5 w-5" />
-                      </div>
-                      <h3 className="text-[10px] sm:text-xs lg:text-[10px] xl:text-xs font-bold text-muted-foreground/70 mb-1.5 font-inter tracking-wider uppercase leading-snug">
-                        {phoneItem.channels}
-                      </h3>
-                      <a
-                        href={`tel:${phoneItem.number.replace(/\s/g, '')}`}
-                        className={`font-inter font-semibold text-foreground transition-colors whitespace-nowrap text-[13px] sm:text-sm lg:text-[13px] xl:text-sm ${
-                          isSecond ? 'hover:text-[#03D2D8]' : 'hover:text-[#03B1F7]'
-                        }`}
-                      >
-                        {phoneItem.number}
-                      </a>
-                    </Card>
+                      <Card className="px-4 py-6 border-none shadow-[0_4px_24px_rgba(0,0,0,0.03)] group-hover:shadow-[0_4px_32px_rgba(0,0,0,0.08)] transition-all flex flex-col items-center text-center rounded-2xl">
+                        <div
+                          className={`h-12 w-12 rounded-xl flex items-center justify-center mb-4 transition-colors ${
+                            isSecond
+                              ? 'bg-[#03D2D8]/5 text-[#03D2D8] group-hover:bg-[#03D2D8]/15'
+                              : 'bg-[#03B1F7]/5 text-[#03B1F7] group-hover:bg-[#03B1F7]/15'
+                          }`}
+                        >
+                          <Phone className="h-5 w-5" />
+                        </div>
+                        <h3 className="text-[10px] sm:text-xs lg:text-[10px] xl:text-xs font-bold text-muted-foreground/70 mb-1.5 font-inter tracking-wider uppercase leading-snug">
+                          {phoneItem.channels}
+                        </h3>
+                        <span
+                          className={`font-inter font-semibold text-foreground transition-colors whitespace-nowrap text-[13px] sm:text-sm lg:text-[13px] xl:text-sm ${
+                            isSecond ? 'group-hover:text-[#03D2D8]' : 'group-hover:text-[#03B1F7]'
+                          }`}
+                        >
+                          {phoneItem.number}
+                        </span>
+                      </Card>
+                    </a>
                   );
                 })}
 
                 {!contact.contactInfo.hideLandline && contact.contactInfo.landline && (
-                  <Card className="px-4 py-6 border-none shadow-[0_4px_24px_rgba(0,0,0,0.03)] hover:shadow-[0_4px_32px_rgba(0,0,0,0.05)] transition-all flex flex-col items-center text-center rounded-2xl">
-                    <div className="h-12 w-12 rounded-xl flex items-center justify-center mb-4 bg-[#03D2D8]/5 text-[#03D2D8]">
-                      <Phone className="h-5 w-5" />
-                    </div>
-                    <h3 className="text-xs font-bold text-muted-foreground/70 mb-1 font-inter tracking-wider uppercase">Landline</h3>
-                    <a href={`tel:${contact.contactInfo.landline.replace(/\s/g, '')}`} className="font-inter font-semibold text-foreground hover:text-[#03D2D8] transition-colors whitespace-nowrap text-[13px] sm:text-sm lg:text-[13px] xl:text-sm">
-                      {contact.contactInfo.landline}
-                    </a>
-                  </Card>
+                  <a
+                    href={`tel:${contact.contactInfo.landline.replace(/\s/g, '')}`}
+                    className="block group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#03D2D8] rounded-2xl"
+                  >
+                    <Card className="px-4 py-6 border-none shadow-[0_4px_24px_rgba(0,0,0,0.03)] group-hover:shadow-[0_4px_32px_rgba(0,0,0,0.08)] transition-all flex flex-col items-center text-center rounded-2xl">
+                      <div className="h-12 w-12 rounded-xl flex items-center justify-center mb-4 bg-[#03D2D8]/5 text-[#03D2D8] group-hover:bg-[#03D2D8]/15 transition-colors">
+                        <Phone className="h-5 w-5" />
+                      </div>
+                      <h3 className="text-xs font-bold text-muted-foreground/70 mb-1 font-inter tracking-wider uppercase">Landline</h3>
+                      <span className="font-inter font-semibold text-foreground group-hover:text-[#03D2D8] transition-colors whitespace-nowrap text-[13px] sm:text-sm lg:text-[13px] xl:text-sm">
+                        {contact.contactInfo.landline}
+                      </span>
+                    </Card>
+                  </a>
                 )}
               </div>
 

@@ -108,6 +108,12 @@
             },
             "activityPhotos": [
                 {
+                    "src": "/photos/work-n-wave/lifestyle-scuba-diving.webp",
+                    "alt": "Scuba diver exploring colorful coral reefs and tropical marine life in Puerto Galera",
+                    "width": 628,
+                    "height": 628
+                },
+                {
                     "src": "/photos/work-n-wave/coast-clifftop-ocean-view-01.webp",
                     "alt": "Turquoise water below a forested clifftop on the Puerto Galera coast",
                     "width": 2400,
@@ -360,7 +366,7 @@
                 "parkingInfo": "Parking at the hotel is extremely limited. Please contact us in advance to check availability if you plan to bring your vehicle.",
                 "shippingLines": "Montenegro, Gallerian, and Island Water going to Balatero, Puerto Galera.",
                 "disclaimer": "Schedules and routes are subject to weather conditions and operator changes. We recommend verifying directly with transport operators before your trip.",
-                "mapEmbedUrl": "https://www.google.com/maps?q=White+Beach,+San+Isidro,+Puerto+Galera,+Oriental+Mindoro,+Philippines&z=15&output=embed",
+                "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3879.5134564509144!2d120.90020437757184!3d13.504051186862384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bcf9852a835f15%3A0x464ca81a40ce5967!2sWork%20'n%20Wave!5e0!3m2!1sen!2sph!4v1795996328942!5m2!1sen!2sph",
                 "photos": []
             },
             "locationPolicies": {

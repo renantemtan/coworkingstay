@@ -117,7 +117,9 @@ export function LocationWorkPlay({ activitiesDescription, activitiesDisclaimer, 
                                 ? "max-w-[21rem] grid-cols-1"
                                 : photos.length === 2
                                   ? "max-w-md grid-cols-1 sm:max-w-[43rem] sm:grid-cols-2"
-                                  : "max-w-md grid-cols-1 sm:max-w-5xl sm:grid-cols-3"
+                                  : photos.length === 3
+                                    ? "max-w-md grid-cols-1 sm:max-w-5xl sm:grid-cols-3"
+                                    : "max-w-md grid-cols-1 sm:max-w-3xl sm:grid-cols-2 lg:max-w-7xl lg:grid-cols-4"
                         }`}
                     >
                         {photos.map((photo, i) => (
@@ -138,7 +140,9 @@ export function LocationWorkPlay({ activitiesDescription, activitiesDisclaimer, 
                                             ? "(max-width: 639px) 100vw, 336px"
                                             : photos.length === 2
                                               ? "(max-width: 639px) 100vw, (max-width: 767px) 50vw, 336px"
-                                              : "(max-width: 639px) 100vw, (max-width: 1023px) 33vw, 336px"
+                                              : photos.length === 3
+                                                ? "(max-width: 639px) 100vw, (max-width: 1023px) 33vw, 336px"
+                                                : "(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 25vw"
                                     }
                                     className="object-cover transition-transform duration-700 hover:scale-105"
                                 />
