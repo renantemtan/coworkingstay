@@ -20,6 +20,14 @@ describe('Site & Location Image Assets Integrity', () => {
     assertPublicAssetExists('/photos/home/lake-blue-sky-and-islands-03-sunrise-v5.webp', 'Home hero background');
     assertPublicAssetExists('/logos/coworkingstay_logo.svg', 'Header/Footer brand logo');
     assertPublicAssetExists('/logos/cws_logo_black_lightborder.svg', 'Home hero logo');
+    assertPublicAssetExists('/og/home.jpg', 'Home OpenGraph background');
+    assertPublicAssetExists('/og/work-n-wave.jpg', 'Work n Wave OpenGraph background');
+    assertPublicAssetExists('/og/work-n-lake.jpg', 'Work n Lake OpenGraph background');
+    assertPublicAssetExists('/og/work-n-surf.jpg', 'Work n Surf OpenGraph background');
+    assertPublicAssetExists('/og/logo-home.png', 'Home OpenGraph logo');
+    assertPublicAssetExists('/og/logo-work-n-wave.png', 'Work n Wave OpenGraph logo');
+    assertPublicAssetExists('/og/logo-work-n-lake.png', 'Work n Lake OpenGraph logo');
+    assertPublicAssetExists('/og/logo-work-n-surf.png', 'Work n Surf OpenGraph logo');
   });
 
   it('verifies every location image, overview photo, lifestyle activity photo, room/coworking photo, and gallery photo exists', async () => {
