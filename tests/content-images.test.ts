@@ -76,6 +76,9 @@ describe('Site & Location Image Assets Integrity', () => {
 
     const wave = locations.find((l) => l.id === 'work-n-wave')!;
     expect(wave.image).toBe('/photos/work-n-wave/coast-clifftop-ocean-view-01.webp');
+    expect(wave.overviewPhoto?.src).toBe('/photos/work-n-wave/property-entrance-01.webp');
+    expect(fs.existsSync(path.join(PUBLIC_DIR, 'photos/work-n-wave/property-entrance.webp'))).toBe(false);
+    expect(fs.readdirSync(path.join(PUBLIC_DIR, 'photos/work-n-wave'))).toHaveLength(47);
 
     const lake = locations.find((l) => l.id === 'work-n-lake')!;
     expect(lake.image).toBe('/photos/work-n-lake/lake-wooded-shoreline.webp');
