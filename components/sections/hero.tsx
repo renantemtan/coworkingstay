@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback } from 'react';
 import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ChevronDown } from 'lucide-react';
 import type { BrandIdentity } from '@/types/content';
 
 interface HeroSectionProps {
@@ -106,27 +106,23 @@ export function HeroSection({ identity }: HeroSectionProps) {
         </motion.div>
       </div>
 
-      {/* Scroll indicator — icon only */}
-      <motion.div
+      {/* Clickable scroll cue — matches location heroes */}
+      <motion.button
+        type="button"
+        onClick={scrollToLocations}
+        aria-label="Scroll down to explore locations"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ duration: 1, delay: 1.2 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
+        transition={{ duration: 0.8, delay: 0.8 }}
+        className="absolute bottom-5 left-1/2 -translate-x-1/2 z-10 flex items-center justify-center p-2 text-white/85 hover:text-white transition-colors cursor-pointer"
       >
-        <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
-          className="flex flex-col items-center"
+        <motion.span
+          animate={{ y: [0, 5, 0] }}
+          transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
         >
-          <div className="h-8 w-5 rounded-full border-2 border-white/30 p-1">
-            <motion.div
-              animate={{ y: [0, 10, 0] }}
-              transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
-              className="h-1.5 w-1.5 rounded-full bg-white/60"
-            />
-          </div>
-        </motion.div>
-      </motion.div>
+          <ChevronDown className="h-9 w-9 drop-shadow" strokeWidth={2.25} />
+        </motion.span>
+      </motion.button>
     </section>
   );
 }

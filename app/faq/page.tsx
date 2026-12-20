@@ -2,12 +2,7 @@ import type { Metadata } from 'next';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { getFaqPage, getAllLocations, getSiteConfig } from '@/lib/content-loader';
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from '@/components/ui/accordion';
+import { FaqAccordion } from '@/components/sections/faq-accordion';
 import { FaqSchema } from '@/components/seo/structured-data';
 
 export const metadata: Metadata = {
@@ -62,25 +57,7 @@ export default async function FAQPage() {
         {/* FAQs */}
         <section className="px-4 pt-12 pb-20 sm:px-6 sm:pt-16 sm:pb-28 lg:px-8">
           <div className="mx-auto max-w-3xl space-y-16">
-            {faqData.groups.map((group, groupIndex) => (
-              <div key={groupIndex} className="space-y-6">
-                <h2 className="font-sora text-2xl font-semibold text-[#03B1F7] border-b pb-4">
-                  {group.name}
-                </h2>
-                <Accordion type="single" collapsible>
-                  {group.faqs.map((faq, faqIndex) => (
-                    <AccordionItem key={faqIndex} value={`item-${groupIndex}-${faqIndex}`}>
-                      <AccordionTrigger className="text-lg font-medium text-foreground hover:text-primary text-left">
-                        {faq.question}
-                      </AccordionTrigger>
-                      <AccordionContent className="text-base text-muted-foreground whitespace-pre-line leading-relaxed">
-                        <FormattedText text={faq.answer} />
-                      </AccordionContent>
-                    </AccordionItem>
-                  ))}
-                </Accordion>
-              </div>
-            ))}
+            <FaqAccordion groups={faqData.groups} />
 
             {faqData.disclaimer && (
               <div className="pt-8 border-t">

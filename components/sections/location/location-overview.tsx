@@ -107,7 +107,7 @@ export function LocationOverview({
     ];
 
     return (
-        <section className="py-12 sm:py-16 bg-white" id="overview">
+        <section className="py-12 sm:py-16 bg-white scroll-mt-16" id="overview">
             <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-10">
 
                 {/* Section header */}

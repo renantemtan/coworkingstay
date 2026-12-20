@@ -1,1378 +1,1383 @@
 {
-    "identity": {
-        "name": "CoWorkingStay",
-        "mainTag": "Your best workday starts here.",
-        "subTag": "Designed for those who refuse to choose between future results and today's reality.",
-        "mission": "We bridge the gap between professional performance and the fundamental human need to live life fully with nature, creating sanctuaries where productivity, unbound freedom and creative clarity enables you to thrive.",
-        "uniqueValueProposition": [
-            "Coworking-first — built for productivity for high-performing people",
-            "Proper working environment — work zones for focus and collaboration",
-            "Privacy by design — quiet spaces, respectful boundaries, uninterrupted focus",
-            "Nature-powered performance — nature is part of the system, not a reward"
-        ],
-        "values": [
-            "Respect",
-            "Collaboration",
-            "Growth",
-            "Freedom"
-        ],
-        "colors": {
-            "navy": "#0C4A96",
-            "blue": "#0158F5",
-            "sky": "#03B1F7",
-            "aqua": "#03D2D8",
-            "red": "#E53652",
-            "orange": "#E8704F",
-            "sand": "#EAA785",
-            "charcoal": "#333F50",
-            "grey": "#D6DCE5"
-        },
-        "typography": {
-            "heading": "Sora",
-            "body": "Inter",
-            "accent": "Caveat"
-        },
-        "voice": "Energetic, Formal + Adventurous",
-        "targetMarket": [
-            "Remote Working Professionals",
-            "Digital Nomads",
-            "Programmers / Developers / Indie Hackers",
-            "Freelancers & Independent Consultants (Designers, Writers, Marketers)",
-            "Startup Founders / Startup Teams / Product Builders",
-            "Content Creators, Influencers, Vloggers, YouTubers, Podcasters",
-            "Couples/Friends on 'work + vacation' (hackathons, strategy planning, team building)",
-            "Night Warriors (call center & nightshift workers)",
-            "Students on 'study + vacation' (grad students, board reviewers, exam takers)",
-            "Wellness-Oriented High Performers",
-            "Weekend Work Warriors (workathons)"
-        ],
-        "reach": [
-            "Local (Metro Manila + nearby provinces)",
-            "National (Philippines)",
-            "International"
-        ]
+  "identity": {
+    "name": "CoWorkingStay",
+    "mainTag": "Your best workday starts here.",
+    "subTag": "Designed for those who refuse to choose between future results and today's reality.",
+    "mission": "We bridge the gap between professional performance and the fundamental human need to live life fully with nature, creating sanctuaries where productivity, unbound freedom and creative clarity enables you to thrive.",
+    "uniqueValueProposition": [
+      "Coworking-first — built for productivity for high-performing people",
+      "Proper working environment — work zones for focus and collaboration",
+      "Privacy by design — quiet spaces, respectful boundaries, uninterrupted focus",
+      "Nature-powered performance — nature is part of the system, not a reward"
+    ],
+    "values": [
+      "Respect",
+      "Collaboration",
+      "Growth",
+      "Freedom"
+    ],
+    "colors": {
+      "navy": "#0C4A96",
+      "blue": "#0158F5",
+      "sky": "#03B1F7",
+      "aqua": "#03D2D8",
+      "red": "#E53652",
+      "orange": "#E8704F",
+      "sand": "#EAA785",
+      "charcoal": "#333F50",
+      "grey": "#D6DCE5"
     },
-    "pillars": [
-        {
-            "id": "performance",
-            "title": "Performance",
-            "promise": "Professional work environments for focus and collaboration",
-            "description": "",
-            "icon": "Zap",
-            "color": "#0158F5"
-        },
-        {
-            "id": "freedom",
-            "title": "Freedom",
-            "promise": "Destinations that make it effortless to reset between sessions",
-            "description": "",
-            "icon": "Wind",
-            "color": "#03B1F7"
-        },
-        {
-            "id": "synergy",
-            "title": "Synergy",
-            "promise": "Work and life designed to amplify each other",
-            "description": "",
-            "icon": "Network",
-            "color": "#03D2D8"
-        }
+    "typography": {
+      "heading": "Sora",
+      "body": "Inter",
+      "accent": "Caveat"
+    },
+    "voice": "Energetic, Formal + Adventurous",
+    "targetMarket": [
+      "Remote Working Professionals",
+      "Digital Nomads",
+      "Programmers / Developers / Indie Hackers",
+      "Freelancers & Independent Consultants (Designers, Writers, Marketers)",
+      "Startup Founders / Startup Teams / Product Builders",
+      "Content Creators, Influencers, Vloggers, YouTubers, Podcasters",
+      "Couples/Friends on 'work + vacation' (hackathons, strategy planning, team building)",
+      "Night Warriors (call center & nightshift workers)",
+      "Students on 'study + vacation' (grad students, board reviewers, exam takers)",
+      "Wellness-Oriented High Performers",
+      "Weekend Work Warriors (workathons)"
     ],
-    "locations": [
-        {
-            "id": "work-n-wave",
-            "slug": "work-n-wave-puerto-galera",
-            "name": "Work 'n Wave",
-            "tagline": "Work the day. Ride the wave. Live the life.",
-            "address": "White Beach San Isidro, Puerto Galera, Philippines",
-            "status": "soft open",
-            "cta": "Book Now",
-            "amenities": [
-                "Coworking Space",
-                "Workstations",
-                "Focus-Zones",
-                "Collab-Zones",
-                "Conference Room",
-                "Outdoor Mini Gym",
-                "Lounge",
-                "Power Backup"
-            ],
-            "rooms": "Spacious rooms with 2 double beds",
-            "description": "Experience the lifestyle blend at Work 'n Wave. Located in Puerto Galera, offering a balance of productivity and adventure.",
-            "image": "/photos/work-n-wave/coast-clifftop-ocean-view-01.webp",
-            "overviewPhoto": {
-                "src": "/photos/work-n-wave/property-entrance.webp",
-                "alt": "Work 'n Wave entrance with a red pergola, white fence, wooden gate and gatehouse",
-                "width": 1448,
-                "height": 1086
-            },
-            "activityPhotos": [
-                {
-                    "src": "/photos/work-n-wave/lifestyle-scuba-diving.webp",
-                    "alt": "Scuba diver exploring colorful coral reefs and tropical marine life in Puerto Galera",
-                    "width": 628,
-                    "height": 628
-                },
-                {
-                    "src": "/photos/work-n-wave/coast-clifftop-ocean-view-01.webp",
-                    "alt": "Turquoise water below a forested clifftop on the Puerto Galera coast",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/beach-sunset-over-water.webp",
-                    "alt": "Red and orange sunset sky over the sea near Puerto Galera",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/property-garden-gathering-01.webp",
-                    "alt": "Guests relaxing together on the Work 'n Wave garden lawn",
-                    "width": 1448,
-                    "height": 1086
-                }
-            ],
-            "contact": {
-                "email": "worknwave@coworkingstay.com",
-                "number": "+63 915 333 6948",
-                "phones": [
-                    {
-                        "number": "+63 915 333 6948",
-                        "channels": "Mobile Call • SMS • WhatsApp • Viber • Telegram"
-                    },
-                    {
-                        "number": "+63 917 837 5643",
-                        "channels": "Mobile Call Only • WhatsApp • Telegram"
-                    }
-                ],
-                "messenger": "tbd",
-                "landline": "+63 43 748 9110",
-                "hideLandline": true,
-                "socials": {
-                    "facebook": "tbd",
-                    "instagram": "tbd",
-                    "linkedin": "tbd",
-                    "youtube": "tbd",
-                    "tiktok": "tbd"
-                }
-            },
-            "activities": [
-                {
-                    "category": "Water & Ocean",
-                    "items": [
-                        "Scuba diving",
-                        "Snorkeling",
-                        "Free diving",
-                        "Sailing",
-                        "Island hopping",
-                        "Water sports"
-                    ]
-                },
-                {
-                    "category": "Land adventure",
-                    "items": [
-                        "Mud kart",
-                        "ATV",
-                        "Archery",
-                        "Paintball",
-                        "Zipline",
-                        "Mountain bike trail",
-                        "Waterfalls",
-                        "Golf"
-                    ]
-                },
-                {
-                    "category": "Leisure",
-                    "items": [
-                        "Ride and chill",
-                        "Sunset watching",
-                        "Bar hopping",
-                        "Taste the town"
-                    ]
-                },
-                {
-                    "category": "Local Culture",
-                    "items": [
-                        "Mangyan village",
-                        "Muelle pier",
-                        "Mangrove conservation"
-                    ]
-                }
-            ],
-            "features": [
-                "coworking space",
-                "focus + collab zones",
-                "privacy-first • strictly no loud noise",
-                "vibrant marine life",
-                "ride • explore • unwind"
-            ],
-            "logoUrl": "/logos/worknwave_logo_darkbg.svg",
-            "hideStatus": true,
-            "overviewHighlights": [
-                "Premium coworking hotel",
-                "Minutes from the shore",
-                "Built for focus & adventure"
-            ],
-            "coworking": {
-                "description": "A professional workspace designed to support your output. Whether you need quiet space for deep work or a vibrant space for collaboration, our environment is tailored for individuals and teams.",
-                "zones": [
-                    "Focus Zones",
-                    "Collab Zones",
-                    "Lounge Area"
-                ],
-                "conferenceRooms": "A small conference/training room is available for strategy planning, training sessions, and/or client calls.",
-                "technology": [
-                    "Dual monitors available on select workstations",
-                    "High-speed WiFi",
-                    "24/7 Power backup (Site generator)",
-                    "Whiteboards for brainstorming"
-                ],
-                "disclaimer": "Note: Technology and amenities are provided on a best-effort basis and are dependent on external factors such as local ISPs and electricity providers.",
-                "whatToBring": "We encourage guests to bring a **noise-cancelling headset** (for focused work and calls), a **spill-proof mug** (required for drinks at work desks), and a **universal travel power adapter** (if required).",
-                "activities": [
-                    "Focus work sprints",
-                    "Team collaboration",
-                    "Strategy planning",
-                    "Hackathons"
-                ],
-                "photoNote": "Coworking space fitting work ongoing",
-                "photos": [
-                    {
-                        "src": "/photos/work-n-wave/coworking-shared-tables-and-desks-02.webp",
-                        "alt": "Coworking room with long grey shared tables, desk partitions and windows looking onto the trees",
-                        "width": 1448,
-                        "height": 1086
-                    },
-                    {
-                        "src": "/photos/work-n-wave/coworking-mezzanine-stairs.webp",
-                        "alt": "Coworking room with a black steel mezzanine and staircase beside tall windows",
-                        "width": 1448,
-                        "height": 1086
-                    },
-                    {
-                        "src": "/photos/work-n-wave/coworking-window-desks.webp",
-                        "alt": "Individual desks with white partitions along the coworking windows overlooking greenery",
-                        "width": 1448,
-                        "height": 1086
-                    },
-                    {
-                        "src": "/photos/work-n-wave/coworking-shared-desks.webp",
-                        "alt": "Grey partitioned shared desks in the coworking room with the mezzanine behind",
-                        "width": 1448,
-                        "height": 1086
-                    }
-                ]
-            },
-            "accommodation": {
-                "beds": "Two double-size beds (max 4 guests per room)",
-                "amenities": [
-                    "Air conditioning",
-                    "Water heater",
-                    "High-speed internet access",
-                    "Fresh towels & linens"
-                ],
-                "description": "Basic but comfortable. Our rooms are intentionally designed to be restful sanctuaries, focused entirely on providing you with proper sleep and recovery after a long day of work or play.",
-                "rates": {
-                    "unit": "per night",
-                    "indicativeNote": "Rates are indicative only and are subject to change. Contact us for current rates and promo.",
-                    "inclusions": "Includes coworking space access",
-                    "exclusions": "No breakfast included",
-                    "maxRoomsPerRequest": 8,
-                    "maxGuestsPerRoom": 4,
-                    "availabilityNote": "1 to 8 rooms bookable per request, subject to availability.",
-                    "tiers": [
-                        {
-                            "guests": 1,
-                            "php": 2890,
-                            "usd": 55
-                        },
-                        {
-                            "guests": 2,
-                            "php": 3890,
-                            "usd": 75
-                        },
-                        {
-                            "guests": 3,
-                            "php": 4890,
-                            "usd": 95
-                        },
-                        {
-                            "guests": 4,
-                            "php": 5890,
-                            "usd": 115
-                        }
-                    ]
-                },
-                "photos": [
-                    {
-                        "src": "/photos/work-n-wave/room-two-beds-white-2ndF.webp",
-                        "alt": "Second-floor guest room with two double beds in white linens",
-                        "width": 1085,
-                        "height": 1450
-                    },
-                    {
-                        "src": "/photos/work-n-wave/room-two-beds-blue-linens.webp",
-                        "alt": "Guest room with two double beds, teal bed runners and a lit bedside lamp",
-                        "width": 1530,
-                        "height": 2040
-                    },
-                    {
-                        "src": "/photos/work-n-wave/room-two-beds-gray-1stF.webp",
-                        "alt": "First-floor guest room with two double beds in white linens",
-                        "width": 1894,
-                        "height": 1536
-                    },
-                    {
-                        "src": "/photos/work-n-wave/room-two-beds-blue-throws.webp",
-                        "alt": "Two double beds with teal throws in a guest room with cream walls",
-                        "width": 1392,
-                        "height": 2048
-                    }
-                ]
-            },
-            "activitiesDescription": "Crush a focused work sprint in the morning, then explore Puerto Galera's rich marine life dive sites, go snorkeling over vibrant reefs, island-hop to hidden coves, enjoy a drink at the beach, or simply get your fitness goals on track at the outdoor workout area.",
-            "activitiesDisclaimer": "Please note: Most outdoor and adventure activities are provided by third-party local operators and are not affiliated with CoWorkingStay.",
-            "targetActivities": [
-                "Strategy planning",
-                "Hackathon",
-                "Team building",
-                "Focus-work sprints",
-                "Deep study sessions",
-                "Training seminars",
-                "Conferences",
-                "Product building",
-                "Sprint planning",
-                "Technical delivery",
-                "Weekend-warrior sprints",
-                "Overnight-work grinds"
-            ],
-            "gettingHere": {
-                "publicTransport": "From Manila: Take a bus to Batangas Port -> Ferry to Balatero Port (Puerto Galera) -> Tricycle to Work 'n Wave.",
-                "publicTransportDetails": [
-                    "Bus from Manila to Batangas Port: Available from Metro Manila terminals such as PITX (Parañaque Integrated Terminal Exchange), Buendia / Gil Puyat Terminals (JAM Liner, DLTB), and Cubao Terminals (JAM Liner, ALPS, DLTB).",
-                    "Ferry from Batangas Port to Balatero Port (Puerto Galera): Departures via Montenegro, Gallerian, and Island Water.",
-                    "Tricycle from Balatero Port: A 10-15 minute tricycle ride brings you directly to Work 'n Wave at White Beach."
-                ],
-                "privateTransport": "Drive to Batangas Port via SLEX/STAR Tollway.",
-                "privateTransportDetails": [
-                    "Batangas Port offers overnight parking for travelers leaving their cars.",
-                    "If bringing your car, Roll-on/Roll-off (RoRo) ferries are available from Batangas Port to Balatero Port."
-                ],
-                "lateArrivalAlternative": {
-                    "title": "Late Arrival Alternative (via Calapan Port)",
-                    "description": "Missed the last boat for Balatero, Puerto Galera? There is an alternative boat going to Calapan Port, followed by an approximately 1.5-hour drive from Calapan to Balatero, Puerto Galera.",
-                    "note": "Public transport from Calapan to Puerto Galera is limited from 5:00 PM onwards, but there are options to hire a tricycle or a van privately from Calapan to bring you to Puerto Galera after 5:00 PM."
-                },
-                "parkingInfo": "Parking at the hotel is extremely limited. Please contact us in advance to check availability if you plan to bring your vehicle.",
-                "shippingLines": "Montenegro, Gallerian, and Island Water going to Balatero, Puerto Galera.",
-                "disclaimer": "Schedules and routes are subject to weather conditions and operator changes. We recommend verifying directly with transport operators before your trip.",
-                "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3879.5134564509144!2d120.90020437757184!3d13.504051186862384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bcf9852a835f15%3A0x464ca81a40ce5967!2sWork%20'n%20Wave!5e0!3m2!1sen!2sph!4v1795996328942!5m2!1sen!2sph",
-                "photos": []
-            },
-            "locationPolicies": {
-                "guidelines": [
-                    "No loud music or karaoke.",
-                    "Quiet-by-policy in designated areas to respect focus. Keep your voice volume down during calls as a courtesy to others.",
-                    "Coworking etiquette: Proper attire required (no swimwear or top-off in work areas). Observe silence and be mindful.",
-                    "No food in the coworking space (use designated eating areas). Only spill-proof BYO mugs allowed inside.",
-                    "Bring a noise-cancelling headset, a spill-proof mug (required for drinks at work desks), and a universal travel power adapter (if required).",
-                    "Outdoor Mini Gym: Use personal workout headsets for music privately, and bring your own boxing gloves and hand-wraps if using the punching bag.",
-                    "Be considerate: Do not occupy multiple shared spaces simultaneously.",
-                    "No parties or heavy drinking inside the premises, especially in shared spaces.",
-                    "No smoking inside rooms and shared spaces. Please use designated smoking areas.",
-                    "No gambling inside the premises.",
-                    "Clean-as-you-go policy applies to all shared areas.",
-                    "Conserve water (water is supplied from a reserve source).",
-                    "Conserve electricity to prevent intermittent power interruptions.",
-                    "No outside visitors allowed."
-                ],
-                "infoNotes": [
-                    {
-                        "title": "What to Bring",
-                        "text": "For the coworking space, we encourage bringing a noise-cancelling headset, a spill-proof mug (required for drinks at work desks), and a universal travel power adapter (if required). Planning to hit the outdoor mini gym? Pack a workout headset to play your music privately, plus boxing gloves and hand-wraps if you intend to unleash your wrath on the punching bag!"
-                    }
-                ],
-                "checkIn": "2:00 PM",
-                "checkOut": "11:00 AM",
-                "deposit": "50% deposit required, remaining balance due before check-in.",
-                "cancellation": "Strict no-refund policy. Rebookings are allowed if requested at least 48 hours before check-in, subject to room availability."
-            },
-            "galleryNote": "Coworking office areas are currently under final fitting work.",
-            "gallery": [
-                {
-                    "src": "/photos/work-n-wave/property-garden-and-buildings.webp",
-                    "alt": "Shaded lawn with the guest buildings and a red pergola in the background",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-wave/coast-clifftop-ocean-view-01.webp",
-                    "alt": "Turquoise water below a forested clifftop on the Puerto Galera coast",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/property-pergola-and-pebble-garden.webp",
-                    "alt": "Red pergola with bench above a pebble garden",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/beach-shoreline-at-sunset.webp",
-                    "alt": "Pebbly shoreline at sunset with a child standing with arms outstretched",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/coworking-shared-workspace-wide.webp",
-                    "alt": "Wide view of the shared coworking room with long tables and window desks",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-wave/property-entrance-at-night-01.webp",
-                    "alt": "Entrance gate and gatehouse lit up at night with a pergola beside it",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/property-balcony-overlooking-roofs-01.webp",
-                    "alt": "View from a guest balcony over red roofs and the garden path",
-                    "width": 641,
-                    "height": 855
-                },
-                {
-                    "src": "/photos/work-n-wave/coworking-desks-and-mezzanine.webp",
-                    "alt": "Partitioned desks and shared tables beneath the coworking mezzanine",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-wave/property-garden-at-night.webp",
-                    "alt": "Garden lawn and trees softly lit after dark",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-wave/beach-sandy-bay-01.webp",
-                    "alt": "Sandy beach and forested headland on a clear day",
-                    "width": 481,
-                    "height": 855
-                },
-                {
-                    "src": "/photos/work-n-wave/property-pavilion-at-night.webp",
-                    "alt": "Lit pavilion seen through the trees at night",
-                    "width": 384,
-                    "height": 854
-                },
-                {
-                    "src": "/photos/work-n-wave/property-guest-building-facade.webp",
-                    "alt": "Three-storey guest building with arched balconies and a landscaped garden",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-wave/coast-grassy-hillside-view-01.webp",
-                    "alt": "Grassy hillside overlooking the sea under a wide sky",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/property-pergola-seating.webp",
-                    "alt": "Pergola and wooden bench seating beneath a palm tree",
-                    "width": 641,
-                    "height": 854
-                },
-                {
-                    "src": "/photos/work-n-wave/coworking-shared-tables-and-desks-01.webp",
-                    "alt": "Coworking room with a long grey table and partitioned desks along the windows",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-wave/property-guest-building-at-night.webp",
-                    "alt": "Guest building balconies and string-lit pavilion roof at night",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/property-covered-bench-at-night.webp",
-                    "alt": "Covered bench seating area in the evening light",
-                    "width": 1800,
-                    "height": 2400
-                },
-                {
-                    "src": "/photos/work-n-wave/fitness-outdoor-exercise-area.webp",
-                    "alt": "Outdoor mini gym with a covered roof, weights and a pull-up frame",
-                    "width": 1086,
-                    "height": 1448
-                },
-                {
-                    "src": "/photos/work-n-wave/property-covered-pavilion.webp",
-                    "alt": "Covered pavilion with arched openings beside the garden path",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/coworking-mezzanine-and-table.webp",
-                    "alt": "Large shared table and mezzanine staircase inside the coworking space",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-wave/coast-clifftop-ocean-view-02.webp",
-                    "alt": "Clifftop view of clear turquoise water and a forested shoreline",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/property-garden-path-at-night-02.webp",
-                    "alt": "Garden path lined with pebbles between buildings at night",
-                    "width": 384,
-                    "height": 854
-                },
-                {
-                    "src": "/photos/work-n-wave/property-pavilion-and-garden.webp",
-                    "alt": "Open-air pavilion with a red roof beside a garden walkway",
-                    "width": 854,
-                    "height": 641
-                },
-                {
-                    "src": "/photos/work-n-wave/beach-waves-under-clouds.webp",
-                    "alt": "Waves rolling onto the shore beneath a cloudy sky",
-                    "width": 2400,
-                    "height": 1297
-                },
-                {
-                    "src": "/photos/work-n-wave/property-upper-terrace.webp",
-                    "alt": "Upper terrace walkway with patterned tiles looking toward the hills",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/property-pavilion-and-garden-at-night.webp",
-                    "alt": "Pavilion and guest building beside the garden at night",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/room-two-beds-portrait.webp",
-                    "alt": "Two double beds with grey and white linens in a guest room",
-                    "width": 1536,
-                    "height": 2048
-                },
-                {
-                    "src": "/photos/work-n-wave/coast-clifftop-ocean-view-03.webp",
-                    "alt": "Wide clifftop view over the sea toward distant islands",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/property-wooden-porch-at-night.webp",
-                    "alt": "Wooden guest porch with a woven wall lit at night",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-wave/beach-sunset-with-boats.webp",
-                    "alt": "Sunset over a busy beach with boats and a sand sculpture",
-                    "width": 400,
-                    "height": 533
-                },
-                {
-                    "src": "/photos/work-n-wave/coworking-window-workspace.webp",
-                    "alt": "Coworking windows, shared tables and the mezzanine staircase",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-wave/property-gate-and-path-at-night.webp",
-                    "alt": "Open wooden gate and path into the property at night",
-                    "width": 1800,
-                    "height": 2400
-                },
-                {
-                    "src": "/photos/work-n-wave/property-entrance-at-night-02.webp",
-                    "alt": "Wide night view of the Work 'n Wave entrance and gatehouse",
-                    "width": 2400,
-                    "height": 1472
-                },
-                {
-                    "src": "/photos/work-n-wave/property-garden-path-at-night-01.webp",
-                    "alt": "Pebble-edged garden path leading to the guest building at night",
-                    "width": 1800,
-                    "height": 2400
-                },
-                {
-                    "src": "/photos/work-n-wave/transport-passenger-ferry.webp",
-                    "alt": "Passenger ferry docked at the pier",
-                    "width": 2400,
-                    "height": 1800
-                }
-            ]
-        },
-        {
-            "id": "work-n-lake",
-            "slug": "work-n-lake-cavinti-laguna",
-            "name": "Work 'n Lake",
-            "tagline": "The private productivity island.",
-            "address": "Cavinti, Laguna, Philippines",
-            "status": "coming soon",
-            "cta": "Join the Waitlist",
-            "amenities": [
-                "Coworking Space",
-                "Workstations",
-                "Focus-Zones",
-                "Collab-Zones",
-                "Conference Room",
-                "Lounge",
-                "Power Backup",
-                "Lakeside Deck"
-            ],
-            "description": "An exclusive lakeside retreat engineered for focus and meaningful collaboration. Surrounded by the serene mountains of Laguna, Work 'n Lake is where teams come to build, strategize, and recharge — far from the noise of the city.",
-            "image": "/photos/work-n-lake/lake-wooded-shoreline.webp",
-            "overviewPhoto": {
-                "src": "/photos/work-n-lake/construction-cabin-among-trees.webp",
-                "alt": "Elevated lakeside cabin structure nestled among tall forest trees",
-                "caption": "Work 'n Lake site under development",
-                "width": 1448,
-                "height": 1086
-            },
-            "activityPhotos": [],
-            "contact": {
-                "email": "worknlake@coworkingstay.com",
-                "number": "TBD",
-                "socials": {
-                    "facebook": "tbd",
-                    "instagram": "tbd",
-                    "linkedin": "tbd"
-                }
-            },
-            "activities": [
-                {
-                    "category": "Lake Activities",
-                    "items": [
-                        "Kayaking",
-                        "Fishing",
-                        "Paddleboarding",
-                        "Lake swimming"
-                    ]
-                },
-                {
-                    "category": "Land Adventures",
-                    "items": [
-                        "Waterfall trekking",
-                        "Mountain biking",
-                        "Nature trails",
-                        "Farm visits"
-                    ]
-                },
-                {
-                    "category": "Leisure",
-                    "items": [
-                        "Sunrise meditation",
-                        "Lakeside yoga",
-                        "Stargazing",
-                        "Local cuisine tours"
-                    ]
-                },
-                {
-                    "category": "Local Culture",
-                    "items": [
-                        "Pagsanjan Falls day trip",
-                        "Hot springs",
-                        "Local artisan workshops"
-                    ]
-                }
-            ],
-            "features": [
-                "lakefront workspace",
-                "private island setting",
-                "serene and quiet retreat",
-                "sunrise + sunset views",
-                "kayak • paddleboard • fishing"
-            ],
-            "logoUrl": "/logos/worknlake_logo_darkbg.svg",
-            "hideStatus": false,
-            "overviewHighlights": [
-                "Private lakeside setting",
-                "Focus environment",
-                "Built for teams & strategy"
-            ],
-            "coworking": {
-                "description": "A sanctuary of concentration nestled by the lake. The workspace is designed to minimize distractions and maximize creative output, with zones tailored for solo deep work and team collaboration alike.",
-                "zones": [
-                    "Focus Zones",
-                    "Collab Zones",
-                    "Lakeside Deck (Outdoor workspace)"
-                ],
-                "conferenceRooms": "Dedicated conference and training room available for team strategy sessions, workshops, and client presentations.",
-                "technology": [
-                    "Dual monitors available on select workstations",
-                    "Projector equipped in the conference/training room",
-                    "High-speed WiFi",
-                    "Power backup (site generator)",
-                    "Whiteboards for brainstorming"
-                ],
-                "disclaimer": "Note: Technology and amenities are provided on a best-effort basis and are dependent on external factors such as local ISPs and electricity providers.",
-                "whatToBring": "We encourage guests to bring a **noise-cancelling headset** (for focused work and calls), a **spill-proof mug** (required for drinks at work desks), and a **universal travel power adapter** (if required).",
-                "activities": [
-                    "focus work sprints",
-                    "team collaboration",
-                    "strategy planning",
-                    "hackathons"
-                ],
-                "photos": []
-            },
-            "accommodation": {
-                "beds": "Configuration TBD (Room setup being finalized)",
-                "amenities": [
-                    "Air conditioning",
-                    "Water heater",
-                    "High-speed internet access",
-                    "Fresh towels & linens"
-                ],
-                "description": "Basic but comfortable. Our rooms are intentionally designed to be restful sanctuaries, focused entirely on providing you with proper sleep and recovery after a long day of work or play.",
-                "photos": []
-            },
-            "activitiesDescription": "Wake up to misty mountain views, crush a focused work block, then kayak across the lake before lunch. Afternoons are for waterfall hikes or lakeside strategy sessions — and lakeside downtime.",
-            "targetActivities": [
-                "Strategy planning",
-                "Hackathon",
-                "Team building",
-                "Focus-work sprints",
-                "Deep study sessions",
-                "Training seminars",
-                "Conferences",
-                "Product building",
-                "Sprint planning",
-                "Technical delivery",
-                "Weekend-warrior sprints",
-                "Overnight-work grinds"
-            ],
-            "gettingHere": {
-                "publicTransport": "From Manila: Take a bus to Santa Cruz, Laguna → Jeepney or Tricycle to Cavinti → Local transport to the property.",
-                "publicTransportDetails": [
-                    "Bus to Santa Cruz, Laguna: ~₱150 - ₱250 ($3 - $5)",
-                    "Jeepney to Cavinti: ~₱50 - ₱80 ($1 - $2)",
-                    "Tricycle to property: ~₱50 - ₱100 ($1 - $2)"
-                ],
-                "privateTransport": "Drive via SLEX → Calamba exit → through Pagsanjan to Cavinti. Approximately 3-4 hours from Metro Manila.",
-                "privateTransportDetails": [
-                    "Free parking available at the property.",
-                    "Road is fully paved but winding in mountainous sections."
-                ],
-                "disclaimer": "Fares and schedules are estimates and subject to change by the transport operators.",
-                "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61826.22!2d121.48!3d14.24!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd6c6b5a6e97d1%3A0x5c4e63c7c0e1cae2!2sCavinti%2C%20Laguna!5e0!3m2!1sen!2sph!4v1700000000000!5m2!1sen!2sph",
-                "photos": []
-            },
-            "locationPolicies": {
-                "guidelines": [
-                    "No loud music or karaoke.",
-                    "Quiet-by-policy in designated areas to respect focus.",
-                    "Coworking etiquette: No swimwear or top-off in work areas. Observe silence and be mindful.",
-                    "No food in the coworking space (use designated eating areas). Only spill-proof BYO mugs allowed inside.",
-                    "Be considerate: Do not occupy multiple shared spaces simultaneously.",
-                    "No parties or heavy drinking inside the premises, especially in shared spaces.",
-                    "No smoking inside rooms and shared spaces. Please use designated smoking areas.",
-                    "No gambling inside the premises.",
-                    "Clean-as-you-go policy applies to all shared areas.",
-                    "Conserve water (water is supplied from a reserve source).",
-                    "Conserve electricity to prevent intermittent power interruptions.",
-                    "No outside visitors allowed."
-                ],
-                "checkIn": "2:00 PM",
-                "checkOut": "11:00 AM",
-                "deposit": "50% deposit required, remaining balance due before check-in.",
-                "cancellation": "Strict no-refund policy. Rebookings are allowed if requested at least 48 hours before check-in, subject to room availability."
-            },
-            "gallery": [
-                {
-                    "src": "/photos/work-n-lake/lake-wooded-shoreline.webp",
-                    "alt": "Calm turquoise-green lake bordered by a lush wooded shoreline under a clear blue sky",
-                    "width": 2048,
-                    "height": 921
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-forested-shore.webp",
-                    "alt": "Wide view across calm lake waters toward a densely forested shore",
-                    "width": 2400,
-                    "height": 1350
-                },
-                {
-                    "src": "/photos/work-n-lake/property-wooded-lakeside-ground.webp",
-                    "alt": "Shaded footpath winding through lakeside trees toward the water",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-lake/construction-cabin-among-trees.webp",
-                    "alt": "Elevated lakeside cabin structure nestled among tall forest trees",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-blue-sky-and-islands-01.webp",
-                    "alt": "Expansive lake view with wooded islands beneath a bright blue sky",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/property-lakeside-trees-01.webp",
-                    "alt": "Tall trees along the grassy lakeside property grounds",
-                    "width": 2048,
-                    "height": 1536
-                },
-                {
-                    "src": "/photos/work-n-lake/property-lakeside-view-from-shelter.webp",
-                    "alt": "View of the calm lake framed from beneath a lakeside shelter",
-                    "width": 1536,
-                    "height": 1696
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-orange-sunset-shore.webp",
-                    "alt": "Deep orange sunset sky reflected across the lake beside a dark shoreline",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/construction-workers-timber-frame.webp",
-                    "alt": "Timber framing overlooking the blue lake through surrounding trees",
-                    "width": 1448,
-                    "height": 1086
-                },
-                {
-                    "src": "/photos/work-n-lake/property-lakeside-clearing.webp",
-                    "alt": "Open grassy clearing beside the lake bordered by tall trees",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/property-wooded-ground-at-dusk.webp",
-                    "alt": "Wooded lakeside grounds under a quiet dusk sky",
-                    "width": 922,
-                    "height": 2048
-                },
-                {
-                    "src": "/photos/work-n-lake/property-lakeside-trees-golden-hour.webp",
-                    "alt": "Warm golden-hour light across the wooded lakeside grounds",
-                    "width": 2048,
-                    "height": 1536
-                },
-                {
-                    "src": "/photos/work-n-lake/construction-timber-frame.webp",
-                    "alt": "Timber roof framing taking shape amidst lakeside greenery",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/property-sun-through-lakeside-trees.webp",
-                    "alt": "Sunlight filtering through tall trees along the lakeshore",
-                    "width": 1536,
-                    "height": 2048
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-kayak-near-forest.webp",
-                    "alt": "Kayaker paddling on calm water beside the forested lakeshore",
-                    "width": 2400,
-                    "height": 1350
-                },
-                {
-                    "src": "/photos/work-n-lake/construction-building-framework.webp",
-                    "alt": "Structural framework of a lakeside building under development",
-                    "width": 1920,
-                    "height": 970
-                },
-                {
-                    "src": "/photos/work-n-lake/property-lakeside-trees-portrait.webp",
-                    "alt": "Canopy of tall lakeside trees with the lake glimpsed beyond",
-                    "width": 1536,
-                    "height": 2048
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-blue-sky-and-islands-02.webp",
-                    "alt": "Calm lake waters stretching toward green islands and scattered clouds",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-grassy-shore.webp",
-                    "alt": "Grassy lakeshore meeting tranquil water and forested hills",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-cloud-covered-mountain.webp",
-                    "alt": "Mist and clouds resting over mountain ridges beyond the lake",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-pink-clouds-and-shore.webp",
-                    "alt": "Soft pink evening clouds above the silhouetted lakeshore",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-bird-over-water.webp",
-                    "alt": "Bird gliding low above the calm surface of the lake",
-                    "width": 640,
-                    "height": 921
-                },
-                {
-                    "src": "/photos/work-n-lake/property-lakeside-trees-02.webp",
-                    "alt": "Shaded grove of mature trees overlooking the lake",
-                    "width": 2048,
-                    "height": 1536
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-golden-sunset.webp",
-                    "alt": "Warm golden sunset glowing over the tranquil lake and hills",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-sunset-clouds-01.webp",
-                    "alt": "Dramatic sunset clouds mirrored on the still lake surface",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-golden-shoreline.webp",
-                    "alt": "Golden afternoon light reflecting along the wooded shoreline",
-                    "width": 1464,
-                    "height": 1952
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-pink-evening-sky.webp",
-                    "alt": "Pastel pink dusk sky reflected in calm lake waters",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-sunset-through-trees.webp",
-                    "alt": "Sunset sky and shimmering lake seen through lakeside tree trunks",
-                    "width": 922,
-                    "height": 2048
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-mountain-at-dusk.webp",
-                    "alt": "Mountain silhouette rising behind the lake at dusk",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-sunset-clouds-02.webp",
-                    "alt": "Wide twilight sky with glowing clouds above the lake horizon",
-                    "width": 2400,
-                    "height": 1238
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-family-on-shore-at-dusk.webp",
-                    "alt": "Silhouettes along the peaceful lakeshore at dusk",
-                    "width": 1080,
-                    "height": 810
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-blue-sky-and-islands-03.webp",
-                    "alt": "Panoramic view of wooded lake islands under a clear sky",
-                    "width": 2400,
-                    "height": 1410
-                },
-                {
-                    "src": "/photos/work-n-lake/lake-shore-at-dusk.webp",
-                    "alt": "Wide dusk horizon over the quiet lake shoreline",
-                    "width": 1080,
-                    "height": 486
-                }
-            ]
-        },
-        {
-            "id": "work-n-surf",
-            "slug": "work-n-surf-la-union",
-            "name": "Work 'n Surf",
-            "tagline": "Surf, sunset, and success synchronized.",
-            "address": "Luna, La Union, Philippines",
-            "status": "coming soon",
-            "cta": "Join the Waitlist",
-            "amenities": [
-                "Coworking Space",
-                "Workstations",
-                "Focus-Zones",
-                "Collab-Zones",
-                "Conference Room",
-                "Lounge",
-                "Power Backup",
-                "Surf Gear Storage"
-            ],
-            "description": "The destination for high-flying professionals where the best surf meets peak performance. Work 'n Surf in La Union is designed for creators, builders, and remote professionals who want the energy of a surf town with the discipline of a proper workspace.",
-            "image": "/photos/work-n-surf/beach-sunset-over-sea.webp",
-            "overviewPhoto": {
-                "src": "/photos/work-n-surf/garden-flower-at-coastal-sunset.webp",
-                "alt": "Pink desert rose flower in the coastal garden overlooking the La Union shore at sunset",
-                "width": 2048,
-                "height": 1536
-            },
-            "activityPhotos": [],
-            "contact": {
-                "email": "worknsurf@coworkingstay.com",
-                "number": "TBD",
-                "socials": {
-                    "facebook": "tbd",
-                    "instagram": "tbd",
-                    "linkedin": "tbd"
-                }
-            },
-            "activities": [
-                {
-                    "category": "Surf & Ocean",
-                    "items": [
-                        "Surfing (beginners to advanced)",
-                        "Surf lessons",
-                        "Paddleboarding",
-                        "Beach volleyball"
-                    ]
-                },
-                {
-                    "category": "Land Adventures",
-                    "items": [
-                        "Mountain biking",
-                        "Grape farm tours",
-                        "Hiking trails",
-                        "Motorcycle rides"
-                    ]
-                },
-                {
-                    "category": "Leisure",
-                    "items": [
-                        "Sunset watching",
-                        "Bar hopping",
-                        "Night market",
-                        "Live music & acoustic nights"
-                    ]
-                },
-                {
-                    "category": "Local Culture",
-                    "items": [
-                        "Surf community events",
-                        "Local food crawl",
-                        "Art galleries",
-                        "Weekend farmers market"
-                    ]
-                }
-            ],
-            "features": [
-                "ocean-infinity work views",
-                "surf-by-day • serene-by-night",
-                "young energy vibe",
-                "sea and mountains combined",
-                "urban drive, provincial pace"
-            ],
-            "logoUrl": "/logos/worknsurf_logo_darkbg.svg",
-            "hideStatus": false,
-            "overviewHighlights": [
-                "Steps from the surf break",
-                "Young energy, serious output",
-                "Built for builders & creators"
-            ],
-            "coworking": {
-                "description": "A high-energy workspace infused with the rhythm of La Union's surf culture. Built for people who work hard and play harder — with zones for heads-down focus and open-floor collaboration.",
-                "zones": [
-                    "Focus Zones",
-                    "Collab Zones",
-                    "Lounge Area"
-                ],
-                "conferenceRooms": "Dedicated conference and training room available for team strategy sessions, workshops, and client presentations.",
-                "technology": [
-                    "Dual monitors available on select workstations",
-                    "Projector equipped in the conference/training room",
-                    "High-speed WiFi",
-                    "Power backup (Site generator)",
-                    "Whiteboards for brainstorming"
-                ],
-                "disclaimer": "Note: Technology and amenities are provided on a best-effort basis and are dependent on external factors such as local ISPs and electricity providers.",
-                "whatToBring": "We encourage guests to bring a **noise-cancelling headset** (for focused work and calls), a **spill-proof mug** (required for drinks at work desks), and a **universal travel power adapter** (if required).",
-                "activities": [
-                    "Focus work sprints",
-                    "Team collaboration",
-                    "Strategy planning",
-                    "Hackathons"
-                ],
-                "photos": []
-            },
-            "accommodation": {
-                "beds": "Configuration TBD (Room setup being finalized)",
-                "amenities": [
-                    "Air conditioning",
-                    "Water heater",
-                    "High-speed internet access",
-                    "Fresh towels & linens"
-                ],
-                "description": "Basic but comfortable. Our rooms are intentionally designed to be restful sanctuaries, focused entirely on providing you with proper sleep and recovery after a long day of work or play.",
-                "photos": []
-            },
-            "activitiesDescription": "Dawn patrol before your first standup call. Afternoon surf sessions between deep work blocks. Sunset sessions with your team. Or when the swell is flat, unwind and recover properly — because tomorrow, the waves (and the work) won't wait.",
-            "targetActivities": [
-                "Strategy planning",
-                "Hackathon",
-                "Team building",
-                "Focus-work sprints",
-                "Deep study sessions",
-                "Training seminars",
-                "Conferences",
-                "Product building",
-                "Sprint planning",
-                "Technical delivery",
-                "Weekend-warrior sprints",
-                "Overnight-work grinds"
-            ],
-            "gettingHere": {
-                "publicTransport": "From Manila: Take a bus (Partas, Dominion, or Philippine Rabbit) direct to San Fernando, La Union → Tricycle or shuttle to Luna/San Juan beach area.",
-                "publicTransportDetails": [
-                    "Bus to San Fernando, La Union: ~₱400 - ₱700 ($7 - $12)",
-                    "Tricycle to surf area: ~₱50 - ₱150 ($1 - $3)"
-                ],
-                "privateTransport": "Drive via TPLEX (Tarlac-Pangasinan-La Union Expressway). Approximately 4-5 hours from Metro Manila.",
-                "privateTransportDetails": [
-                    "Free parking available at the property.",
-                    "Well-paved highway with minimal traffic outside peak travel seasons."
-                ],
-                "disclaimer": "Fares and schedules are estimates and subject to change by the transport operators.",
-                "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30536.48!2d120.32!3d16.62!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3391a17dbb18e031%3A0x74f7d1e10260a48e!2sLuna%2C%20La%20Union!5e0!3m2!1sen!2sph!4v1700000000000!5m2!1sen!2sph",
-                "photos": []
-            },
-            "locationPolicies": {
-                "guidelines": [
-                    "No loud music or karaoke.",
-                    "Quiet-by-policy in designated areas to respect focus.",
-                    "Coworking etiquette: No swimwear or top-off in work areas. Observe silence and be mindful.",
-                    "No food in the coworking space (use designated eating areas). Only spill-proof BYO mugs allowed inside.",
-                    "Be considerate: Do not occupy multiple shared spaces simultaneously.",
-                    "No parties or heavy drinking inside the premises, especially in shared spaces.",
-                    "No smoking inside rooms and shared spaces. Please use designated smoking areas.",
-                    "No gambling inside the premises.",
-                    "Clean-as-you-go policy applies to all shared areas.",
-                    "Conserve water (water is supplied from a reserve source).",
-                    "Conserve electricity to prevent intermittent power interruptions.",
-                    "No outside visitors allowed."
-                ],
-                "checkIn": "2:00 PM",
-                "checkOut": "11:00 AM",
-                "deposit": "50% deposit required, remaining balance due before check-in.",
-                "cancellation": "Strict no-refund policy. Rebookings are allowed if requested at least 48 hours before check-in, subject to room availability."
-            },
-            "gallery": [
-                {
-                    "src": "/photos/work-n-surf/beach-sunset-over-sea.webp",
-                    "alt": "Golden sun setting over gentle waves along the La Union pebble beach",
-                    "width": 2343,
-                    "height": 1660
-                },
-                {
-                    "src": "/photos/work-n-surf/beach-sunset-through-clouds.webp",
-                    "alt": "Warm sunlight breaking through clouds over the sea at sunset",
-                    "width": 2048,
-                    "height": 1536
-                },
-                {
-                    "src": "/photos/work-n-surf/beach-sunset-orange-sky.webp",
-                    "alt": "Vibrant orange sunset sky reflected over the evening surf",
-                    "width": 1080,
-                    "height": 1920
-                },
-                {
-                    "src": "/photos/work-n-surf/garden-flower-at-coastal-sunset.webp",
-                    "alt": "Pink desert rose flower in the coastal garden overlooking the shore at sunset",
-                    "width": 2048,
-                    "height": 1536
-                },
-                {
-                    "src": "/photos/work-n-surf/beach-gate-and-shore.webp",
-                    "alt": "Beachfront gate opening onto the La Union shoreline",
-                    "width": 2400,
-                    "height": 1800
-                },
-                {
-                    "src": "/photos/work-n-surf/beach-shore-behind-fence.webp",
-                    "alt": "View over the coastal fence toward the beach and open sea",
-                    "width": 2048,
-                    "height": 1536
-                },
-                {
-                    "src": "/photos/work-n-surf/beach-waves-on-pebbles-01.webp",
-                    "alt": "Ocean waves washing onto the pebble beach in La Union",
-                    "width": 2400,
-                    "height": 1350
-                },
-                {
-                    "src": "/photos/work-n-surf/beach-pebble-shore-portrait.webp",
-                    "alt": "Gentle surf rolling across the smooth pebble shoreline",
-                    "width": 1536,
-                    "height": 2048
-                },
-                {
-                    "src": "/photos/work-n-surf/beach-rocky-shore-and-sky.webp",
-                    "alt": "Rocky coastal shore beneath an expansive sky",
-                    "width": 2048,
-                    "height": 1536
-                },
-                {
-                    "src": "/photos/work-n-surf/beach-rocky-shore-under-clouds.webp",
-                    "alt": "Clouds gathering over the rocky La Union coastline",
-                    "width": 2048,
-                    "height": 1536
-                }
-            ]
-        }
-    ],
-    "personas": [
-        {
-            "id": "remote-professionals",
-            "title": "Remote / Hybrid Working Professionals",
-            "description": "Escape the office without missing a beat. Bring your A-game to the beach.",
-            "icon": "Briefcase",
-            "color": "bg-blue-500"
-        },
-        {
-            "id": "nomads",
-            "title": "Digital Nomads",
-            "description": "Stable fiber internet, backup power, and a community of doers wherever you land.",
-            "icon": "Laptop",
-            "color": "bg-sky-500"
-        },
-        {
-            "id": "developers",
-            "title": "Programmers / Developers / Indie Hackers",
-            "description": "Focus zones, available external monitors, and generator backup power. Ship code, not excuses.",
-            "icon": "Code2",
-            "color": "bg-emerald-500"
-        },
-        {
-            "id": "freelancers",
-            "title": "Freelancers & Independent Consultants",
-            "description": "Client calls from paradise. Creative flow fueled by nature, not noise.",
-            "icon": "Palette",
-            "color": "bg-rose-500"
-        },
-        {
-            "id": "startups",
-            "title": "Startup Founders / Startup Teams / Product Builders",
-            "description": "War rooms with ocean views. Retreats that actually produce results.",
-            "icon": "Users",
-            "color": "bg-indigo-500"
-        },
-        {
-            "id": "creators",
-            "title": "Content Creators, Influencers, Vloggers, YouTubers, Podcasters",
-            "description": "Scenic backdrops, reliable uploads, and a creator-friendly atmosphere.",
-            "icon": "Palette",
-            "color": "bg-pink-500"
-        },
-        {
-            "id": "couples-friends",
-            "title": "Couples/Friends on 'work + vacation'",
-            "description": "Blend productivity with play—hack, plan, bond, then unwind together.",
-            "icon": "Users",
-            "color": "bg-amber-500"
-        },
-        {
-            "id": "night-warriors",
-            "title": "Night Warriors",
-            "description": "Quiet-by-policy spaces with 24/7 power and internet for your graveyard shift.",
-            "icon": "Laptop",
-            "color": "bg-violet-500"
-        },
-        {
-            "id": "students",
-            "title": "Students on 'study + vacation'",
-            "description": "Focus zones for cramming, nature breaks for recharging. Pass and play.",
-            "icon": "Laptop",
-            "color": "bg-teal-500"
-        },
-        {
-            "id": "wellness",
-            "title": "Wellness-Oriented High Performers",
-            "description": "Balance peak output with mindful recovery in nature-rich environments.",
-            "icon": "Briefcase",
-            "color": "bg-green-500"
-        },
-        {
-            "id": "weekend-warriors",
-            "title": "Weekend Work Warriors",
-            "description": "Turn your weekend into a sprint—arrive Friday, ship Monday, surf in between.",
-            "icon": "Briefcase",
-            "color": "bg-orange-500"
-        }
-    ],
-    "amenities": [
-        {
-            "title": "High-Speed Wi-Fi",
-            "description": "Reliable Wi-Fi backed by on-site generator power to keep your work on track.",
-            "icon": "Wifi"
-        },
-        {
-            "title": "24/7 Power Backup",
-            "description": "Full-site generator support. Power interruptions won't disrupt your workflow.",
-            "icon": "Zap"
-        },
-        {
-            "title": "Ergonomic Workstations",
-            "description": "Spacious desks, comfortable seating, and external monitors.",
-            "icon": "Monitor"
-        },
-        {
-            "title": "Focus + Collab Zones",
-            "description": "Sound-managed areas for deep work and dedicated collaboration spaces for teamwork.",
-            "icon": "Mic2"
-        }
-    ],
-    "membershipPlans": [
-        {
-            "id": "day-pass",
-            "title": "Day Pass",
-            "price": "₱500",
-            "period": "/day",
-            "description": "Perfect for visitors and occasional deep work sessions.",
-            "features": [
-                "Access from 8am - 8pm",
-                "High-speed fiber internet",
-                "Open coworking area",
-                "Unlimited coffee/water"
-            ],
-            "cta": "Book Day Pass",
-            "highlight": false
-        },
-        {
-            "id": "weekly",
-            "title": "Weekly Nomad",
-            "price": "₱2,500",
-            "period": "/week",
-            "description": "Ideal for a productive workation week.",
-            "features": [
-                "24/7 Access",
-                "Priority desk choice",
-                "Meeting room credits (2hr)",
-                "Community event access",
-                "Locker usage"
-            ],
-            "cta": "Get Weekly",
-            "highlight": true
-        },
-        {
-            "id": "monthly",
-            "title": "Monthly Resident",
-            "price": "₱8,000",
-            "period": "/month",
-            "description": "Best value for long-term remote workers.",
-            "features": [
-                "24/7 Unlimited Access",
-                "Dedicated desk option",
-                "Meeting room credits (10hr)",
-                "Business address",
-                "Guest passes (2/mo)"
-            ],
-            "cta": "Get Monthly",
-            "highlight": false
-        }
+    "reach": [
+      "Local (Metro Manila + nearby provinces)",
+      "National (Philippines)",
+      "International"
     ]
+  },
+  "pillars": [
+    {
+      "id": "performance",
+      "title": "Performance",
+      "promise": "Professional work environments for focus and collaboration",
+      "description": "",
+      "icon": "Zap",
+      "color": "#0158F5"
+    },
+    {
+      "id": "freedom",
+      "title": "Freedom",
+      "promise": "Destinations that make it effortless to reset between sessions",
+      "description": "",
+      "icon": "Wind",
+      "color": "#03B1F7"
+    },
+    {
+      "id": "synergy",
+      "title": "Synergy",
+      "promise": "Work and life designed to amplify each other",
+      "description": "",
+      "icon": "Network",
+      "color": "#03D2D8"
+    }
+  ],
+  "locations": [
+    {
+      "id": "work-n-wave",
+      "slug": "work-n-wave-puerto-galera",
+      "name": "Work 'n Wave",
+      "tagline": "Work the day. Ride the wave. Live the life.",
+      "address": "White Beach San Isidro, Puerto Galera, Philippines",
+      "status": "soft open",
+      "cta": "Book Now",
+      "amenities": [
+        "Coworking Space",
+        "Workstations",
+        "Focus-Zones",
+        "Collab-Zones",
+        "Conference Room",
+        "Outdoor Mini Gym",
+        "Lounge",
+        "Power Backup"
+      ],
+      "rooms": "Spacious rooms with 2 double beds",
+      "description": "Experience the lifestyle blend at Work 'n Wave. Located in Puerto Galera, offering a balance of productivity and adventure.",
+      "image": "/photos/work-n-wave/coast-clifftop-ocean-view-01.webp",
+      "overviewPhoto": {
+        "src": "/photos/work-n-wave/property-entrance.webp",
+        "alt": "Work 'n Wave entrance with a red pergola, white fence, wooden gate and gatehouse",
+        "width": 1448,
+        "height": 1086
+      },
+      "activityPhotos": [
+        {
+          "src": "/photos/work-n-wave/lifestyle-scuba-diving.webp",
+          "alt": "Scuba diver exploring colorful coral reefs and tropical marine life in Puerto Galera",
+          "width": 628,
+          "height": 628
+        },
+        {
+          "src": "/photos/work-n-wave/coast-clifftop-ocean-view-01.webp",
+          "alt": "Turquoise water below a forested clifftop on the Puerto Galera coast",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/beach-sunset-over-water.webp",
+          "alt": "Red and orange sunset sky over the sea near Puerto Galera",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/property-garden-gathering-01.webp",
+          "alt": "Guests relaxing together on the Work 'n Wave garden lawn",
+          "width": 1448,
+          "height": 1086
+        }
+      ],
+      "contact": {
+        "email": "worknwave@coworkingstay.com",
+        "number": "+63 915 333 6948",
+        "phones": [
+          {
+            "number": "+63 915 333 6948",
+            "channels": "Mobile Call • SMS • WhatsApp • Viber • Telegram"
+          },
+          {
+            "number": "+63 917 837 5643",
+            "channels": "Mobile Call • WhatsApp • Telegram"
+          }
+        ],
+        "messenger": "tbd",
+        "landline": "+63 43 748 9110",
+        "hideLandline": true,
+        "socials": {
+          "facebook": "tbd",
+          "instagram": "tbd",
+          "linkedin": "tbd",
+          "youtube": "tbd",
+          "tiktok": "tbd"
+        }
+      },
+      "activities": [
+        {
+          "category": "Water & Ocean",
+          "items": [
+            "Scuba diving",
+            "Snorkeling",
+            "Free diving",
+            "Sailing",
+            "Island hopping",
+            "Water sports"
+          ]
+        },
+        {
+          "category": "Land adventure",
+          "items": [
+            "Mud kart",
+            "ATV",
+            "Archery",
+            "Paintball",
+            "Zipline",
+            "Mountain bike trail",
+            "Waterfalls",
+            "Golf"
+          ]
+        },
+        {
+          "category": "Leisure",
+          "items": [
+            "Ride and chill",
+            "Sunset watching",
+            "Bar hopping",
+            "Taste the town"
+          ]
+        },
+        {
+          "category": "Local Culture",
+          "items": [
+            "Mangyan village",
+            "Muelle pier",
+            "Mangrove conservation"
+          ]
+        }
+      ],
+      "features": [
+        "coworking space",
+        "focus + collab zones",
+        "privacy-first • strictly no loud noise",
+        "vibrant marine life",
+        "ride • explore • unwind"
+      ],
+      "logoUrl": "/logos/worknwave_logo_darkbg.svg",
+      "hideStatus": true,
+      "overviewHighlights": [
+        "Premium coworking hotel",
+        "Minutes from the shore",
+        "Built for focus & adventure"
+      ],
+      "coworking": {
+        "description": "A professional workspace designed to support your output. Whether you need quiet space for deep work or a vibrant space for collaboration, our environment is tailored for individuals and teams.",
+        "zones": [
+          "Focus Zones",
+          "Collab Zones",
+          "Lounge Area"
+        ],
+        "conferenceRooms": "A small conference/training room is available for strategy planning, training sessions, and/or client calls.",
+        "technology": [
+          "Dual monitors available on select workstations",
+          "High-speed WiFi",
+          "24/7 Power backup (Site generator)",
+          "Whiteboards for brainstorming"
+        ],
+        "disclaimer": "Note: Technology and amenities are provided on a best-effort basis and are dependent on external factors such as local ISPs and electricity providers.",
+        "whatToBring": "We encourage guests to bring a **noise-cancelling headset** (for focused work and calls), a **spill-proof mug** (required for drinks at work desks), and a **universal travel power adapter** (if required).",
+        "activities": [
+          "Focus work sprints",
+          "Team collaboration",
+          "Strategy planning",
+          "Hackathons"
+        ],
+        "photoNote": "Coworking space fitting work ongoing",
+        "photos": [
+          {
+            "src": "/photos/work-n-wave/coworking-shared-tables-and-desks-02.webp",
+            "alt": "Coworking room with long grey shared tables, desk partitions and windows looking onto the trees",
+            "width": 1448,
+            "height": 1086
+          },
+          {
+            "src": "/photos/work-n-wave/coworking-mezzanine-stairs.webp",
+            "alt": "Coworking room with a black steel mezzanine and staircase beside tall windows",
+            "width": 1448,
+            "height": 1086
+          },
+          {
+            "src": "/photos/work-n-wave/coworking-window-desks.webp",
+            "alt": "Individual desks with white partitions along the coworking windows overlooking greenery",
+            "width": 1448,
+            "height": 1086
+          },
+          {
+            "src": "/photos/work-n-wave/coworking-shared-desks.webp",
+            "alt": "Grey partitioned shared desks in the coworking room with the mezzanine behind",
+            "width": 1448,
+            "height": 1086
+          }
+        ]
+      },
+      "accommodation": {
+        "beds": "Two double-size beds (max 4 guests per room)",
+        "amenities": [
+          "Air conditioning",
+          "Water heater",
+          "High-speed internet access",
+          "Fresh towels & linens"
+        ],
+        "description": "Basic but comfortable. Our rooms are intentionally designed to be restful sanctuaries, focused entirely on providing you with proper sleep and recovery after a long day of work or play.",
+        "rates": {
+          "unit": "per night",
+          "indicativeNote": "Rates are indicative only and are subject to change. Contact us for current rates and promo.",
+          "inclusions": "Includes coworking space access",
+          "exclusions": "No breakfast included",
+          "maxRoomsPerRequest": 8,
+          "maxGuestsPerRoom": 4,
+          "availabilityNote": "1 to 8 rooms bookable per request, subject to availability.",
+          "tiers": [
+            {
+              "guests": 1,
+              "php": 2890,
+              "usd": 55
+            },
+            {
+              "guests": 2,
+              "php": 3890,
+              "usd": 75
+            },
+            {
+              "guests": 3,
+              "php": 4890,
+              "usd": 95
+            },
+            {
+              "guests": 4,
+              "php": 5890,
+              "usd": 115
+            }
+          ]
+        },
+        "photos": [
+          {
+            "src": "/photos/work-n-wave/room-two-beds-white-2ndF.webp",
+            "alt": "Second-floor guest room with two double beds in white linens",
+            "width": 1085,
+            "height": 1450
+          },
+          {
+            "src": "/photos/work-n-wave/room-two-beds-blue-linens.webp",
+            "alt": "Guest room with two double beds, teal bed runners and a lit bedside lamp",
+            "width": 1530,
+            "height": 2040
+          },
+          {
+            "src": "/photos/work-n-wave/room-two-beds-gray-1stF.webp",
+            "alt": "First-floor guest room with two double beds in white linens",
+            "width": 1894,
+            "height": 1536
+          },
+          {
+            "src": "/photos/work-n-wave/room-two-beds-blue-throws.webp",
+            "alt": "Two double beds with teal throws in a guest room with cream walls",
+            "width": 1392,
+            "height": 2048
+          }
+        ]
+      },
+      "activitiesDescription": "Crush a focused work sprint in the morning, then explore Puerto Galera's rich marine life dive sites, go snorkeling over vibrant reefs, island-hop to hidden coves, enjoy a drink at the beach, or simply get your fitness goals on track at the outdoor workout area.",
+      "activitiesDisclaimer": "Please note: Most outdoor and adventure activities are provided by third-party local operators and are not affiliated with CoWorkingStay.",
+      "targetActivities": [
+        "Strategy planning",
+        "Hackathon",
+        "Team building",
+        "Focus-work sprints",
+        "Deep study sessions",
+        "Training seminars",
+        "Conferences",
+        "Product building",
+        "Sprint planning",
+        "Technical delivery",
+        "Weekend-warrior sprints",
+        "Overnight-work grinds"
+      ],
+      "gettingHere": {
+        "publicTransport": "From Manila: Take a bus to Batangas Port -> Ferry to Balatero Port (Puerto Galera) -> Tricycle to Work 'n Wave.",
+        "publicTransportDetails": [
+          "Bus from Manila to Batangas Port: Available from Metro Manila terminals such as PITX (Parañaque Integrated Terminal Exchange), Buendia / Gil Puyat Terminals (JAM Liner, DLTB), and Cubao Terminals (JAM Liner, ALPS, DLTB).",
+          "Ferry from Batangas Port to Balatero Port (Puerto Galera): Departures via Montenegro, Gallerian, and Island Water.",
+          "Tricycle from Balatero Port: A 10-15 minute tricycle ride brings you directly to Work 'n Wave at White Beach."
+        ],
+        "privateTransport": "Drive to Batangas Port via SLEX/STAR Tollway.",
+        "privateTransportDetails": [
+          "Batangas Port offers overnight parking for travelers leaving their cars.",
+          "If bringing your car, Roll-on/Roll-off (RoRo) ferries are available from Batangas Port to Balatero Port."
+        ],
+        "lateArrivalAlternative": {
+          "title": "Late Arrival Alternative (via Calapan Port)",
+          "description": "Missed the last boat for Balatero, Puerto Galera? There is an alternative boat going to Calapan Port, followed by an approximately 1.5-hour drive from Calapan to Balatero, Puerto Galera.",
+          "note": "Public transport from Calapan to Puerto Galera is limited from 5:00 PM onwards, but there are options to hire a tricycle or a van privately from Calapan to bring you to Puerto Galera after 5:00 PM."
+        },
+        "parkingInfo": "Parking at the hotel is extremely limited. Please contact us in advance to check availability if you plan to bring your vehicle.",
+        "shippingLines": "Montenegro, Gallerian, and Island Water going to Balatero, Puerto Galera.",
+        "disclaimer": "Schedules and routes are subject to weather conditions and operator changes. We recommend verifying directly with transport operators before your trip.",
+        "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3879.5134564509144!2d120.90020437757184!3d13.504051186862384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bcf9852a835f15%3A0x464ca81a40ce5967!2sWork%20'n%20Wave!5e0!3m2!1sen!2sph!4v1795996328942!5m2!1sen!2sph",
+        "photos": []
+      },
+      "locationPolicies": {
+        "guidelines": [
+          "No loud music or karaoke.",
+          "Quiet-by-policy in designated areas to respect focus. Keep your voice volume down during calls as a courtesy to others.",
+          "Coworking etiquette: Proper attire required (no swimwear or top-off in work areas). Observe silence and be mindful.",
+          "No food in the coworking space (use designated eating areas). Only spill-proof BYO mugs allowed inside.",
+          "Bring a noise-cancelling headset, a spill-proof mug (required for drinks at work desks), and a universal travel power adapter (if required).",
+          "Outdoor Mini Gym: Use personal workout headsets for music privately, and bring your own boxing gloves and hand-wraps if using the punching bag.",
+          "Be considerate: Do not occupy multiple shared spaces simultaneously.",
+          "No parties or heavy drinking inside the premises, especially in shared spaces.",
+          "No smoking inside rooms and shared spaces. Please use designated smoking areas.",
+          "No gambling inside the premises.",
+          "Clean-as-you-go policy applies to all shared areas.",
+          "Conserve water (water is supplied from a reserve source).",
+          "Conserve electricity to prevent intermittent power interruptions.",
+          "No outside visitors allowed."
+        ],
+        "infoNotes": [
+          {
+            "title": "What to Bring",
+            "text": "For the coworking space, we encourage bringing a noise-cancelling headset, a spill-proof mug (required for drinks at work desks), and a universal travel power adapter (if required). Planning to hit the outdoor mini gym? Pack a workout headset to play your music privately, plus boxing gloves and hand-wraps if you intend to unleash your wrath on the punching bag!"
+          }
+        ],
+        "checkIn": "2:00 PM",
+        "checkOut": "11:00 AM",
+        "deposit": "50% deposit required, remaining balance due before check-in.",
+        "cancellation": "Strict no-refund policy. Rebookings are allowed if requested at least 48 hours before check-in, subject to room availability."
+      },
+      "galleryNote": "Coworking office areas are currently under final fitting work.",
+      "gallery": [
+        {
+          "src": "/photos/work-n-wave/property-garden-and-buildings.webp",
+          "alt": "Shaded lawn with the guest buildings and a red pergola in the background",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "src": "/photos/work-n-wave/coast-clifftop-ocean-view-01.webp",
+          "alt": "Turquoise water below a forested clifftop on the Puerto Galera coast",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/property-pergola-and-pebble-garden.webp",
+          "alt": "Red pergola with bench above a pebble garden",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/beach-shoreline-at-sunset.webp",
+          "alt": "Pebbly shoreline at sunset with a child standing with arms outstretched",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/coworking-shared-workspace-wide.webp",
+          "alt": "Wide view of the shared coworking room with long tables and window desks",
+          "width": 1448,
+          "height": 1086,
+          "caption": "Coworking office areas are currently under final fitting work."
+        },
+        {
+          "src": "/photos/work-n-wave/property-entrance-at-night-01.webp",
+          "alt": "Entrance gate and gatehouse lit up at night with a pergola beside it",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/property-balcony-overlooking-roofs-01.webp",
+          "alt": "View from a guest balcony over red roofs and the garden path",
+          "width": 641,
+          "height": 855
+        },
+        {
+          "src": "/photos/work-n-wave/coworking-desks-and-mezzanine.webp",
+          "alt": "Partitioned desks and shared tables beneath the coworking mezzanine",
+          "width": 1448,
+          "height": 1086,
+          "caption": "Coworking office areas are currently under final fitting work."
+        },
+        {
+          "src": "/photos/work-n-wave/property-garden-at-night.webp",
+          "alt": "Garden lawn and trees softly lit after dark",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "src": "/photos/work-n-wave/beach-sandy-bay-01.webp",
+          "alt": "Sandy beach and forested headland on a clear day",
+          "width": 481,
+          "height": 855
+        },
+        {
+          "src": "/photos/work-n-wave/property-pavilion-at-night.webp",
+          "alt": "Lit pavilion seen through the trees at night",
+          "width": 384,
+          "height": 854
+        },
+        {
+          "src": "/photos/work-n-wave/property-guest-building-facade.webp",
+          "alt": "Three-storey guest building with arched balconies and a landscaped garden",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "src": "/photos/work-n-wave/coast-grassy-hillside-view-01.webp",
+          "alt": "Grassy hillside overlooking the sea under a wide sky",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/property-pergola-seating.webp",
+          "alt": "Pergola and wooden bench seating beneath a palm tree",
+          "width": 641,
+          "height": 854
+        },
+        {
+          "src": "/photos/work-n-wave/coworking-shared-tables-and-desks-01.webp",
+          "alt": "Coworking room with a long grey table and partitioned desks along the windows",
+          "width": 1448,
+          "height": 1086,
+          "caption": "Coworking office areas are currently under final fitting work."
+        },
+        {
+          "src": "/photos/work-n-wave/property-guest-building-at-night.webp",
+          "alt": "Guest building balconies and string-lit pavilion roof at night",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/property-covered-bench-at-night.webp",
+          "alt": "Covered bench seating area in the evening light",
+          "width": 1800,
+          "height": 2400
+        },
+        {
+          "src": "/photos/work-n-wave/fitness-outdoor-exercise-area.webp",
+          "alt": "Outdoor mini gym with a covered roof, weights and a pull-up frame",
+          "width": 1086,
+          "height": 1448
+        },
+        {
+          "src": "/photos/work-n-wave/property-covered-pavilion.webp",
+          "alt": "Covered pavilion with arched openings beside the garden path",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/coworking-mezzanine-and-table.webp",
+          "alt": "Large shared table and mezzanine staircase inside the coworking space",
+          "width": 1448,
+          "height": 1086,
+          "caption": "Coworking office areas are currently under final fitting work."
+        },
+        {
+          "src": "/photos/work-n-wave/coast-clifftop-ocean-view-02.webp",
+          "alt": "Clifftop view of clear turquoise water and a forested shoreline",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/property-garden-path-at-night-02.webp",
+          "alt": "Garden path lined with pebbles between buildings at night",
+          "width": 384,
+          "height": 854
+        },
+        {
+          "src": "/photos/work-n-wave/property-pavilion-and-garden.webp",
+          "alt": "Open-air pavilion with a red roof beside a garden walkway",
+          "width": 854,
+          "height": 641
+        },
+        {
+          "src": "/photos/work-n-wave/beach-waves-under-clouds.webp",
+          "alt": "Waves rolling onto the shore beneath a cloudy sky",
+          "width": 2400,
+          "height": 1297
+        },
+        {
+          "src": "/photos/work-n-wave/property-upper-terrace.webp",
+          "alt": "Upper terrace walkway with patterned tiles looking toward the hills",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/property-pavilion-and-garden-at-night.webp",
+          "alt": "Pavilion and guest building beside the garden at night",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/room-two-beds-portrait.webp",
+          "alt": "Two double beds with grey and white linens in a guest room",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "/photos/work-n-wave/coast-clifftop-ocean-view-03.webp",
+          "alt": "Wide clifftop view over the sea toward distant islands",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/property-wooden-porch-at-night.webp",
+          "alt": "Wooden guest porch with a woven wall lit at night",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-wave/beach-sunset-with-boats.webp",
+          "alt": "Sunset over a busy beach with boats and a sand sculpture",
+          "width": 400,
+          "height": 533
+        },
+        {
+          "src": "/photos/work-n-wave/coworking-window-workspace.webp",
+          "alt": "Coworking windows, shared tables and the mezzanine staircase",
+          "width": 1448,
+          "height": 1086,
+          "caption": "Coworking office areas are currently under final fitting work."
+        },
+        {
+          "src": "/photos/work-n-wave/property-gate-and-path-at-night.webp",
+          "alt": "Open wooden gate and path into the property at night",
+          "width": 1800,
+          "height": 2400
+        },
+        {
+          "src": "/photos/work-n-wave/property-entrance-at-night-02.webp",
+          "alt": "Wide night view of the Work 'n Wave entrance and gatehouse",
+          "width": 2400,
+          "height": 1472
+        },
+        {
+          "src": "/photos/work-n-wave/property-garden-path-at-night-01.webp",
+          "alt": "Pebble-edged garden path leading to the guest building at night",
+          "width": 1800,
+          "height": 2400
+        },
+        {
+          "src": "/photos/work-n-wave/transport-passenger-ferry.webp",
+          "alt": "Passenger ferry docked at the pier",
+          "width": 2400,
+          "height": 1800
+        }
+      ]
+    },
+    {
+      "id": "work-n-lake",
+      "slug": "work-n-lake-cavinti-laguna",
+      "name": "Work 'n Lake",
+      "tagline": "The private productivity island.",
+      "address": "Cavinti, Laguna, Philippines",
+      "status": "coming soon",
+      "cta": "Join the Waitlist",
+      "amenities": [
+        "Coworking Space",
+        "Workstations",
+        "Focus-Zones",
+        "Collab-Zones",
+        "Conference Room",
+        "Lounge",
+        "Power Backup",
+        "Lakeside Deck"
+      ],
+      "description": "An exclusive lakeside retreat engineered for focus and meaningful collaboration. Surrounded by the serene mountains of Laguna, Work 'n Lake is where teams come to build, strategize, and recharge — far from the noise of the city.",
+      "image": "/photos/work-n-lake/lake-wooded-shoreline.webp",
+      "overviewPhoto": {
+        "src": "/photos/work-n-lake/construction-cabin-among-trees.webp",
+        "alt": "Elevated lakeside cabin structure nestled among tall forest trees",
+        "caption": "Work 'n Lake site under development",
+        "width": 1448,
+        "height": 1086
+      },
+      "activityPhotos": [],
+      "contact": {
+        "email": "worknlake@coworkingstay.com",
+        "number": "TBD",
+        "socials": {
+          "facebook": "tbd",
+          "instagram": "tbd",
+          "linkedin": "tbd"
+        }
+      },
+      "activities": [
+        {
+          "category": "Lake Activities",
+          "items": [
+            "Kayaking",
+            "Fishing",
+            "Paddleboarding",
+            "Lake swimming"
+          ]
+        },
+        {
+          "category": "Land Adventures",
+          "items": [
+            "Waterfall trekking",
+            "Mountain biking",
+            "Nature trails",
+            "Farm visits"
+          ]
+        },
+        {
+          "category": "Leisure",
+          "items": [
+            "Sunrise meditation",
+            "Lakeside yoga",
+            "Stargazing",
+            "Local cuisine tours"
+          ]
+        },
+        {
+          "category": "Local Culture",
+          "items": [
+            "Pagsanjan Falls day trip",
+            "Hot springs",
+            "Local artisan workshops"
+          ]
+        }
+      ],
+      "features": [
+        "lakefront workspace",
+        "private island setting",
+        "serene and quiet retreat",
+        "sunrise + sunset views",
+        "kayak • paddleboard • fishing"
+      ],
+      "logoUrl": "/logos/worknlake_logo_darkbg.svg",
+      "hideStatus": false,
+      "overviewHighlights": [
+        "Private lakeside setting",
+        "Focus environment",
+        "Built for teams & strategy"
+      ],
+      "coworking": {
+        "description": "A sanctuary of concentration nestled by the lake. The workspace is designed to minimize distractions and maximize creative output, with zones tailored for solo deep work and team collaboration alike.",
+        "zones": [
+          "Focus Zones",
+          "Collab Zones",
+          "Lakeside Deck (Outdoor workspace)"
+        ],
+        "conferenceRooms": "Dedicated conference and training room available for team strategy sessions, workshops, and client presentations.",
+        "technology": [
+          "Dual monitors available on select workstations",
+          "Projector equipped in the conference/training room",
+          "High-speed WiFi",
+          "Power backup (site generator)",
+          "Whiteboards for brainstorming"
+        ],
+        "disclaimer": "Note: Technology and amenities are provided on a best-effort basis and are dependent on external factors such as local ISPs and electricity providers.",
+        "whatToBring": "We encourage guests to bring a **noise-cancelling headset** (for focused work and calls), a **spill-proof mug** (required for drinks at work desks), and a **universal travel power adapter** (if required).",
+        "activities": [
+          "focus work sprints",
+          "team collaboration",
+          "strategy planning",
+          "hackathons"
+        ],
+        "photos": []
+      },
+      "accommodation": {
+        "beds": "Configuration TBD (Room setup being finalized)",
+        "amenities": [
+          "Air conditioning",
+          "Water heater",
+          "High-speed internet access",
+          "Fresh towels & linens"
+        ],
+        "description": "Basic but comfortable. Our rooms are intentionally designed to be restful sanctuaries, focused entirely on providing you with proper sleep and recovery after a long day of work or play.",
+        "photos": []
+      },
+      "activitiesDescription": "Wake up to misty mountain views, crush a focused work block, then kayak across the lake before lunch. Afternoons are for waterfall hikes or lakeside strategy sessions — and lakeside downtime.",
+      "targetActivities": [
+        "Strategy planning",
+        "Hackathon",
+        "Team building",
+        "Focus-work sprints",
+        "Deep study sessions",
+        "Training seminars",
+        "Conferences",
+        "Product building",
+        "Sprint planning",
+        "Technical delivery",
+        "Weekend-warrior sprints",
+        "Overnight-work grinds"
+      ],
+      "gettingHere": {
+        "publicTransport": "From Manila: Take a bus to Santa Cruz, Laguna → Jeepney or Tricycle to Cavinti → Local transport to the property.",
+        "publicTransportDetails": [
+          "Bus to Santa Cruz, Laguna: ~₱150 - ₱250 ($3 - $5)",
+          "Jeepney to Cavinti: ~₱50 - ₱80 ($1 - $2)",
+          "Tricycle to property: ~₱50 - ₱100 ($1 - $2)"
+        ],
+        "privateTransport": "Drive via SLEX → Calamba exit → through Pagsanjan to Cavinti. Approximately 3-4 hours from Metro Manila.",
+        "privateTransportDetails": [
+          "Free parking available at the property.",
+          "Road is fully paved but winding in mountainous sections."
+        ],
+        "disclaimer": "Fares and schedules are estimates and subject to change by the transport operators.",
+        "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61826.22!2d121.48!3d14.24!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bd6c6b5a6e97d1%3A0x5c4e63c7c0e1cae2!2sCavinti%2C%20Laguna!5e0!3m2!1sen!2sph!4v1700000000000!5m2!1sen!2sph",
+        "photos": []
+      },
+      "locationPolicies": {
+        "guidelines": [
+          "No loud music or karaoke.",
+          "Quiet-by-policy in designated areas to respect focus.",
+          "Coworking etiquette: No swimwear or top-off in work areas. Observe silence and be mindful.",
+          "No food in the coworking space (use designated eating areas). Only spill-proof BYO mugs allowed inside.",
+          "Be considerate: Do not occupy multiple shared spaces simultaneously.",
+          "No parties or heavy drinking inside the premises, especially in shared spaces.",
+          "No smoking inside rooms and shared spaces. Please use designated smoking areas.",
+          "No gambling inside the premises.",
+          "Clean-as-you-go policy applies to all shared areas.",
+          "Conserve water (water is supplied from a reserve source).",
+          "Conserve electricity to prevent intermittent power interruptions.",
+          "No outside visitors allowed."
+        ],
+        "checkIn": "2:00 PM",
+        "checkOut": "11:00 AM",
+        "deposit": "50% deposit required, remaining balance due before check-in.",
+        "cancellation": "Strict no-refund policy. Rebookings are allowed if requested at least 48 hours before check-in, subject to room availability."
+      },
+      "gallery": [
+        {
+          "src": "/photos/work-n-lake/lake-wooded-shoreline.webp",
+          "alt": "Calm turquoise-green lake bordered by a lush wooded shoreline under a clear blue sky",
+          "width": 2048,
+          "height": 921
+        },
+        {
+          "src": "/photos/work-n-lake/lake-forested-shore.webp",
+          "alt": "Wide view across calm lake waters toward a densely forested shore",
+          "width": 2400,
+          "height": 1350
+        },
+        {
+          "src": "/photos/work-n-lake/property-wooded-lakeside-ground.webp",
+          "alt": "Shaded footpath winding through lakeside trees toward the water",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "src": "/photos/work-n-lake/construction-cabin-among-trees.webp",
+          "alt": "Elevated lakeside cabin structure nestled among tall forest trees",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "src": "/photos/work-n-lake/lake-blue-sky-and-islands-01.webp",
+          "alt": "Expansive lake view with wooded islands beneath a bright blue sky",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/property-lakeside-trees-01.webp",
+          "alt": "Tall trees along the grassy lakeside property grounds",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "/photos/work-n-lake/property-lakeside-view-from-shelter.webp",
+          "alt": "View of the calm lake framed from beneath a lakeside shelter",
+          "width": 1536,
+          "height": 1696
+        },
+        {
+          "src": "/photos/work-n-lake/lake-orange-sunset-shore.webp",
+          "alt": "Deep orange sunset sky reflected across the lake beside a dark shoreline",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/construction-workers-timber-frame.webp",
+          "alt": "Timber framing overlooking the blue lake through surrounding trees",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "src": "/photos/work-n-lake/property-lakeside-clearing.webp",
+          "alt": "Open grassy clearing beside the lake bordered by tall trees",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/property-wooded-ground-at-dusk.webp",
+          "alt": "Wooded lakeside grounds under a quiet dusk sky",
+          "width": 922,
+          "height": 2048
+        },
+        {
+          "src": "/photos/work-n-lake/property-lakeside-trees-golden-hour.webp",
+          "alt": "Warm golden-hour light across the wooded lakeside grounds",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "/photos/work-n-lake/construction-timber-frame.webp",
+          "alt": "Timber roof framing taking shape amidst lakeside greenery",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/property-sun-through-lakeside-trees.webp",
+          "alt": "Sunlight filtering through tall trees along the lakeshore",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "/photos/work-n-lake/lake-kayak-near-forest.webp",
+          "alt": "Kayaker paddling on calm water beside the forested lakeshore",
+          "width": 2400,
+          "height": 1350
+        },
+        {
+          "src": "/photos/work-n-lake/construction-building-framework.webp",
+          "alt": "Structural framework of a lakeside building under development",
+          "width": 1920,
+          "height": 970
+        },
+        {
+          "src": "/photos/work-n-lake/property-lakeside-trees-portrait.webp",
+          "alt": "Canopy of tall lakeside trees with the lake glimpsed beyond",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "/photos/work-n-lake/lake-blue-sky-and-islands-02.webp",
+          "alt": "Calm lake waters stretching toward green islands and scattered clouds",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/lake-grassy-shore.webp",
+          "alt": "Grassy lakeshore meeting tranquil water and forested hills",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/lake-cloud-covered-mountain.webp",
+          "alt": "Mist and clouds resting over mountain ridges beyond the lake",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/lake-pink-clouds-and-shore.webp",
+          "alt": "Soft pink evening clouds above the silhouetted lakeshore",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/lake-bird-over-water.webp",
+          "alt": "Bird gliding low above the calm surface of the lake",
+          "width": 640,
+          "height": 921
+        },
+        {
+          "src": "/photos/work-n-lake/property-lakeside-trees-02.webp",
+          "alt": "Shaded grove of mature trees overlooking the lake",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "/photos/work-n-lake/lake-golden-sunset.webp",
+          "alt": "Warm golden sunset glowing over the tranquil lake and hills",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/lake-sunset-clouds-01.webp",
+          "alt": "Dramatic sunset clouds mirrored on the still lake surface",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/lake-golden-shoreline.webp",
+          "alt": "Golden afternoon light reflecting along the wooded shoreline",
+          "width": 1464,
+          "height": 1952
+        },
+        {
+          "src": "/photos/work-n-lake/lake-pink-evening-sky.webp",
+          "alt": "Pastel pink dusk sky reflected in calm lake waters",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/lake-sunset-through-trees.webp",
+          "alt": "Sunset sky and shimmering lake seen through lakeside tree trunks",
+          "width": 922,
+          "height": 2048
+        },
+        {
+          "src": "/photos/work-n-lake/lake-mountain-at-dusk.webp",
+          "alt": "Mountain silhouette rising behind the lake at dusk",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-lake/lake-sunset-clouds-02.webp",
+          "alt": "Wide twilight sky with glowing clouds above the lake horizon",
+          "width": 2400,
+          "height": 1238
+        },
+        {
+          "src": "/photos/work-n-lake/lake-family-on-shore-at-dusk.webp",
+          "alt": "Silhouettes along the peaceful lakeshore at dusk",
+          "width": 1080,
+          "height": 810
+        },
+        {
+          "src": "/photos/work-n-lake/lake-blue-sky-and-islands-03.webp",
+          "alt": "Panoramic view of wooded lake islands under a clear sky",
+          "width": 2400,
+          "height": 1410
+        },
+        {
+          "src": "/photos/work-n-lake/lake-shore-at-dusk.webp",
+          "alt": "Wide dusk horizon over the quiet lake shoreline",
+          "width": 1080,
+          "height": 486
+        }
+      ]
+    },
+    {
+      "id": "work-n-surf",
+      "slug": "work-n-surf-la-union",
+      "name": "Work 'n Surf",
+      "tagline": "Surf, sunset, and success synchronized.",
+      "address": "Luna, La Union, Philippines",
+      "status": "coming soon",
+      "cta": "Join the Waitlist",
+      "amenities": [
+        "Coworking Space",
+        "Workstations",
+        "Focus-Zones",
+        "Collab-Zones",
+        "Conference Room",
+        "Lounge",
+        "Power Backup",
+        "Surf Gear Storage"
+      ],
+      "description": "The destination for high-flying professionals where the best surf meets peak performance. Work 'n Surf in La Union is designed for creators, builders, and remote professionals who want the energy of a surf town with the discipline of a proper workspace.",
+      "image": "/photos/work-n-surf/beach-sunset-over-sea.webp",
+      "overviewPhoto": {
+        "src": "/photos/work-n-surf/garden-flower-at-coastal-sunset.webp",
+        "alt": "Pink desert rose flower in the coastal garden overlooking the La Union shore at sunset",
+        "width": 2048,
+        "height": 1536
+      },
+      "activityPhotos": [],
+      "contact": {
+        "email": "worknsurf@coworkingstay.com",
+        "number": "TBD",
+        "socials": {
+          "facebook": "tbd",
+          "instagram": "tbd",
+          "linkedin": "tbd"
+        }
+      },
+      "activities": [
+        {
+          "category": "Surf & Ocean",
+          "items": [
+            "Surfing (beginners to advanced)",
+            "Surf lessons",
+            "Paddleboarding",
+            "Beach volleyball"
+          ]
+        },
+        {
+          "category": "Land Adventures",
+          "items": [
+            "Mountain biking",
+            "Grape farm tours",
+            "Hiking trails",
+            "Motorcycle rides"
+          ]
+        },
+        {
+          "category": "Leisure",
+          "items": [
+            "Sunset watching",
+            "Bar hopping",
+            "Night market",
+            "Live music & acoustic nights"
+          ]
+        },
+        {
+          "category": "Local Culture",
+          "items": [
+            "Surf community events",
+            "Local food crawl",
+            "Art galleries",
+            "Weekend farmers market"
+          ]
+        }
+      ],
+      "features": [
+        "ocean-infinity work views",
+        "surf-by-day • serene-by-night",
+        "young energy vibe",
+        "sea and mountains combined",
+        "urban drive, provincial pace"
+      ],
+      "logoUrl": "/logos/worknsurf_logo_darkbg.svg",
+      "hideStatus": false,
+      "overviewHighlights": [
+        "Steps from the surf break",
+        "Young energy, serious output",
+        "Built for builders & creators"
+      ],
+      "coworking": {
+        "description": "A high-energy workspace infused with the rhythm of La Union's surf culture. Built for people who work hard and play harder — with zones for heads-down focus and open-floor collaboration.",
+        "zones": [
+          "Focus Zones",
+          "Collab Zones",
+          "Lounge Area"
+        ],
+        "conferenceRooms": "Dedicated conference and training room available for team strategy sessions, workshops, and client presentations.",
+        "technology": [
+          "Dual monitors available on select workstations",
+          "Projector equipped in the conference/training room",
+          "High-speed WiFi",
+          "Power backup (Site generator)",
+          "Whiteboards for brainstorming"
+        ],
+        "disclaimer": "Note: Technology and amenities are provided on a best-effort basis and are dependent on external factors such as local ISPs and electricity providers.",
+        "whatToBring": "We encourage guests to bring a **noise-cancelling headset** (for focused work and calls), a **spill-proof mug** (required for drinks at work desks), and a **universal travel power adapter** (if required).",
+        "activities": [
+          "Focus work sprints",
+          "Team collaboration",
+          "Strategy planning",
+          "Hackathons"
+        ],
+        "photos": []
+      },
+      "accommodation": {
+        "beds": "Configuration TBD (Room setup being finalized)",
+        "amenities": [
+          "Air conditioning",
+          "Water heater",
+          "High-speed internet access",
+          "Fresh towels & linens"
+        ],
+        "description": "Basic but comfortable. Our rooms are intentionally designed to be restful sanctuaries, focused entirely on providing you with proper sleep and recovery after a long day of work or play.",
+        "photos": []
+      },
+      "activitiesDescription": "Dawn patrol before your first standup call. Afternoon surf sessions between deep work blocks. Sunset sessions with your team. Or when the swell is flat, unwind and recover properly — because tomorrow, the waves (and the work) won't wait.",
+      "targetActivities": [
+        "Strategy planning",
+        "Hackathon",
+        "Team building",
+        "Focus-work sprints",
+        "Deep study sessions",
+        "Training seminars",
+        "Conferences",
+        "Product building",
+        "Sprint planning",
+        "Technical delivery",
+        "Weekend-warrior sprints",
+        "Overnight-work grinds"
+      ],
+      "gettingHere": {
+        "publicTransport": "From Manila: Take a bus (Partas, Dominion, or Philippine Rabbit) direct to San Fernando, La Union → Tricycle or shuttle to Luna/San Juan beach area.",
+        "publicTransportDetails": [
+          "Bus to San Fernando, La Union: ~₱400 - ₱700 ($7 - $12)",
+          "Tricycle to surf area: ~₱50 - ₱150 ($1 - $3)"
+        ],
+        "privateTransport": "Drive via TPLEX (Tarlac-Pangasinan-La Union Expressway). Approximately 4-5 hours from Metro Manila.",
+        "privateTransportDetails": [
+          "Free parking available at the property.",
+          "Well-paved highway with minimal traffic outside peak travel seasons."
+        ],
+        "disclaimer": "Fares and schedules are estimates and subject to change by the transport operators.",
+        "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30536.48!2d120.32!3d16.62!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3391a17dbb18e031%3A0x74f7d1e10260a48e!2sLuna%2C%20La%20Union!5e0!3m2!1sen!2sph!4v1700000000000!5m2!1sen!2sph",
+        "photos": []
+      },
+      "locationPolicies": {
+        "guidelines": [
+          "No loud music or karaoke.",
+          "Quiet-by-policy in designated areas to respect focus.",
+          "Coworking etiquette: No swimwear or top-off in work areas. Observe silence and be mindful.",
+          "No food in the coworking space (use designated eating areas). Only spill-proof BYO mugs allowed inside.",
+          "Be considerate: Do not occupy multiple shared spaces simultaneously.",
+          "No parties or heavy drinking inside the premises, especially in shared spaces.",
+          "No smoking inside rooms and shared spaces. Please use designated smoking areas.",
+          "No gambling inside the premises.",
+          "Clean-as-you-go policy applies to all shared areas.",
+          "Conserve water (water is supplied from a reserve source).",
+          "Conserve electricity to prevent intermittent power interruptions.",
+          "No outside visitors allowed."
+        ],
+        "checkIn": "2:00 PM",
+        "checkOut": "11:00 AM",
+        "deposit": "50% deposit required, remaining balance due before check-in.",
+        "cancellation": "Strict no-refund policy. Rebookings are allowed if requested at least 48 hours before check-in, subject to room availability."
+      },
+      "gallery": [
+        {
+          "src": "/photos/work-n-surf/beach-sunset-over-sea.webp",
+          "alt": "Golden sun setting over gentle waves along the La Union pebble beach",
+          "width": 2343,
+          "height": 1660
+        },
+        {
+          "src": "/photos/work-n-surf/beach-sunset-through-clouds.webp",
+          "alt": "Warm sunlight breaking through clouds over the sea at sunset",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "/photos/work-n-surf/beach-sunset-orange-sky.webp",
+          "alt": "Vibrant orange sunset sky reflected over the evening surf",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "src": "/photos/work-n-surf/garden-flower-at-coastal-sunset.webp",
+          "alt": "Pink desert rose flower in the coastal garden overlooking the shore at sunset",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "/photos/work-n-surf/beach-gate-and-shore.webp",
+          "alt": "Beachfront gate opening onto the La Union shoreline",
+          "width": 2400,
+          "height": 1800
+        },
+        {
+          "src": "/photos/work-n-surf/beach-shore-behind-fence.webp",
+          "alt": "View over the coastal fence toward the beach and open sea",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "/photos/work-n-surf/beach-waves-on-pebbles-01.webp",
+          "alt": "Ocean waves washing onto the pebble beach in La Union",
+          "width": 2400,
+          "height": 1350
+        },
+        {
+          "src": "/photos/work-n-surf/beach-pebble-shore-portrait.webp",
+          "alt": "Gentle surf rolling across the smooth pebble shoreline",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "src": "/photos/work-n-surf/beach-rocky-shore-and-sky.webp",
+          "alt": "Rocky coastal shore beneath an expansive sky",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "src": "/photos/work-n-surf/beach-rocky-shore-under-clouds.webp",
+          "alt": "Clouds gathering over the rocky La Union coastline",
+          "width": 2048,
+          "height": 1536
+        }
+      ]
+    }
+  ],
+  "personas": [
+    {
+      "id": "remote-professionals",
+      "title": "Remote / Hybrid Working Professionals",
+      "description": "Escape the office without missing a beat. Bring your A-game to the beach.",
+      "icon": "Briefcase",
+      "color": "bg-blue-500"
+    },
+    {
+      "id": "nomads",
+      "title": "Digital Nomads",
+      "description": "Stable fiber internet, backup power, and a community of doers wherever you land.",
+      "icon": "Laptop",
+      "color": "bg-sky-500"
+    },
+    {
+      "id": "developers",
+      "title": "Programmers / Developers / Indie Hackers",
+      "description": "Focus zones, available external monitors, and generator backup power. Ship code, not excuses.",
+      "icon": "Code2",
+      "color": "bg-emerald-500"
+    },
+    {
+      "id": "freelancers",
+      "title": "Freelancers & Independent Consultants",
+      "description": "Client calls from paradise. Creative flow fueled by nature, not noise.",
+      "icon": "Palette",
+      "color": "bg-rose-500"
+    },
+    {
+      "id": "startups",
+      "title": "Startup Founders / Startup Teams / Product Builders",
+      "description": "War rooms with ocean views. Retreats that actually produce results.",
+      "icon": "Users",
+      "color": "bg-indigo-500"
+    },
+    {
+      "id": "creators",
+      "title": "Content Creators, Influencers, Vloggers, YouTubers, Podcasters",
+      "description": "Scenic backdrops, reliable uploads, and a creator-friendly atmosphere.",
+      "icon": "Palette",
+      "color": "bg-pink-500"
+    },
+    {
+      "id": "couples-friends",
+      "title": "Couples/Friends on 'work + vacation'",
+      "description": "Blend productivity with play—hack, plan, bond, then unwind together.",
+      "icon": "Users",
+      "color": "bg-amber-500"
+    },
+    {
+      "id": "night-warriors",
+      "title": "Night Warriors",
+      "description": "Quiet-by-policy spaces with 24/7 power and internet for your graveyard shift.",
+      "icon": "Laptop",
+      "color": "bg-violet-500"
+    },
+    {
+      "id": "students",
+      "title": "Students on 'study + vacation'",
+      "description": "Focus zones for cramming, nature breaks for recharging. Pass and play.",
+      "icon": "Laptop",
+      "color": "bg-teal-500"
+    },
+    {
+      "id": "wellness",
+      "title": "Wellness-Oriented High Performers",
+      "description": "Balance peak output with mindful recovery in nature-rich environments.",
+      "icon": "Briefcase",
+      "color": "bg-green-500"
+    },
+    {
+      "id": "weekend-warriors",
+      "title": "Weekend Work Warriors",
+      "description": "Turn your weekend into a sprint—arrive Friday, ship Monday, surf in between.",
+      "icon": "Briefcase",
+      "color": "bg-orange-500"
+    }
+  ],
+  "amenities": [
+    {
+      "title": "High-Speed Wi-Fi",
+      "description": "Reliable Wi-Fi backed by on-site generator power to keep your work on track.",
+      "icon": "Wifi"
+    },
+    {
+      "title": "24/7 Power Backup",
+      "description": "Full-site generator support. Power interruptions won't disrupt your workflow.",
+      "icon": "Zap"
+    },
+    {
+      "title": "Ergonomic Workstations",
+      "description": "Spacious desks, comfortable seating, and external monitors.",
+      "icon": "Monitor"
+    },
+    {
+      "title": "Focus + Collab Zones",
+      "description": "Sound-managed areas for deep work and dedicated collaboration spaces for teamwork.",
+      "icon": "Mic2"
+    }
+  ],
+  "membershipPlans": [
+    {
+      "id": "day-pass",
+      "title": "Day Pass",
+      "price": "₱500",
+      "period": "/day",
+      "description": "Perfect for visitors and occasional deep work sessions.",
+      "features": [
+        "Access from 8am - 8pm",
+        "High-speed fiber internet",
+        "Open coworking area",
+        "Unlimited coffee/water"
+      ],
+      "cta": "Book Day Pass",
+      "highlight": false
+    },
+    {
+      "id": "weekly",
+      "title": "Weekly Nomad",
+      "price": "₱2,500",
+      "period": "/week",
+      "description": "Ideal for a productive workation week.",
+      "features": [
+        "24/7 Access",
+        "Priority desk choice",
+        "Meeting room credits (2hr)",
+        "Community event access",
+        "Locker usage"
+      ],
+      "cta": "Get Weekly",
+      "highlight": true
+    },
+    {
+      "id": "monthly",
+      "title": "Monthly Resident",
+      "price": "₱8,000",
+      "period": "/month",
+      "description": "Best value for long-term remote workers.",
+      "features": [
+        "24/7 Unlimited Access",
+        "Dedicated desk option",
+        "Meeting room credits (10hr)",
+        "Business address",
+        "Guest passes (2/mo)"
+      ],
+      "cta": "Get Monthly",
+      "highlight": false
+    }
+  ]
 }

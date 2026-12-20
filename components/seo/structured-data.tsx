@@ -140,6 +140,13 @@ interface FaqSchemaProps {
     faqs: { question: string; answer: string }[];
 }
 
+function stripMarkdownForSchema(text: string): string {
+    return text
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+        .replace(/\*\*(.*?)\*\*/g, '$1')
+        .replace(/\*([^*\n]+)\*/g, '$1');
+}
+
 export function FaqSchema({ faqs }: FaqSchemaProps) {
     const data = {
         '@context': 'https://schema.org',
@@ -149,7 +156,7 @@ export function FaqSchema({ faqs }: FaqSchemaProps) {
             name: faq.question,
             acceptedAnswer: {
                 '@type': 'Answer',
-                text: faq.answer,
+                text: stripMarkdownForSchema(faq.answer),
             },
         })),
     };
