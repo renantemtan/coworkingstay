@@ -1241,7 +1241,7 @@
     {
       "id": "nomads",
       "title": "Digital Nomads",
-      "description": "Stable fiber internet, backup power, and a community of doers wherever you land.",
+      "description": "High speed fiber internet, backup power, and a community of doers wherever you land.",
       "icon": "Laptop",
       "color": "bg-sky-500"
     },
@@ -1269,7 +1269,7 @@
     {
       "id": "creators",
       "title": "Content Creators, Influencers, Vloggers, YouTubers, Podcasters",
-      "description": "Scenic backdrops, reliable uploads, and a creator-friendly atmosphere.",
+      "description": "From nature and adventure to reliable uploads, and a creator-friendly atmosphere.",
       "icon": "Palette",
       "color": "bg-pink-500"
     },
@@ -1311,23 +1311,23 @@
   ],
   "amenities": [
     {
-      "title": "High-Speed Wi-Fi",
+      "title": "High-Speed Internet",
       "description": "Reliable Wi-Fi backed by on-site generator power to keep your work on track.",
       "icon": "Wifi"
     },
     {
-      "title": "24/7 Power Backup",
-      "description": "Full-site generator support. Power interruptions won't disrupt your workflow.",
+      "title": "Power Backup",
+      "description": "On-site generator support. Power interruptions won't stop your workflow.",
       "icon": "Zap"
     },
     {
       "title": "Ergonomic Workstations",
-      "description": "Spacious desks, comfortable seating, and external monitors.",
+      "description": "Proper work desks, ergonomic seats, and external monitors.",
       "icon": "Monitor"
     },
     {
       "title": "Focus + Collab Zones",
-      "description": "Sound-managed areas for deep work and dedicated collaboration spaces for teamwork.",
+      "description": "Coworking focus zone areas for deep work and collaboration spaces for teamwork.",
       "icon": "Mic2"
     }
   ],
